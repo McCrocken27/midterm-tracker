@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-28T16:54+00:00",
+"updated": "2026-11-29T01:18+00:00",
 "sources": [
 "Google News",
 "NPR",
@@ -10,7 +10,7 @@
 "t": "Tracking the 2026 Early Vote: Midterm Election Results",
 "src": "NBC News",
 "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5",
-"d": "2026-11-28T14:30+00:00",
+"d": "2026-11-28T22:30+00:00",
 "sum": "",
 "races": []
 },
@@ -18,15 +18,7 @@
 "t": "Midterm Elections 2026: Congress Polls, Charts and More",
 "src": "NBC News",
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
-"d": "2026-11-28T13:30+00:00",
-"sum": "",
-"races": []
-},
-{
-"t": "2026 New York Midterm Election Results",
-"src": "AP News",
-"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kNmtzQ3FneEs5Z2NHQ2RsRmpqUEwtUUxHRjdId0piWTUxQVlJNGpGQndPdENzZG5GSnc4ZmhJX1lMSHZBekttNm5lTFJWaVAteWNaRXlsX2lMekNIb3BQenBFRzAwQWZqUGRFcQ?oc=5",
-"d": "2026-11-28T11:54+00:00",
+"d": "2026-11-28T20:30+00:00",
 "sum": "",
 "races": []
 },
@@ -65,10 +57,10 @@
 "races": []
 },
 {
-"t": "Council Bluffs man declines Iowa House seat after winning race",
-"src": "Radio Iowa",
-"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa19GRWpRSU4zLWZyYW8wczVrdENPdVhGSkl2U0RSMHQyelkyV19tb2hleU9MTWprUlVJSUJ5SXd3OTBJYjJ1STFialhaTmtXLTlVMXlHYkNCYzVsdllHT3BSMFBUYzFLcE03TS1uRWV2N2hMQkY0MS1wQlBqOU9ZMzBmaWRYZ2tucEQ0YU9kTW1fNDBsSk42elZUSXpub3RkWHc?oc=5",
-"d": "2026-11-27T21:48+00:00",
+"t": "Homer voters want recount in State House race separated by 59 votes",
+"src": "Alaska Watchman",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUURPUHZoakZWc3J3RzRVTlZ1bG1NeGVYYWNOWVIteE85SzdUczFQUEVHS3hIcnZuNmZuOTZWcmprZ0pFMXFoaFBiWjVsOXFmcS1fTGs5d0tFWmNhZjBzZzduRWhmbzZEVG1helc1WnZSZHRWc1A5eU5XbEVzZmV5cWJXM1locVFmaEhrRXZ1a3dGR2dpR2dvU1hnUUlJZ3NNWnowaTlObWU3dw?oc=5",
+"d": "2026-11-27T23:30+00:00",
 "sum": "",
 "races": []
 },
@@ -85,6 +77,14 @@
 "src": "The Guardian",
 "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZVdXdlZuQVpCZWc1LV9iWkZaSm9RWlVsZFFBNVIwdmV6UksxZmlQTEpXUVlVXy14TUNGWURxdmZHZVR2V1BfZG1GRXVjT3hDek0zazlad0VXWGtBc0dDRE5LS2pkeFlpaThKaG5qU0ZkZ2dkaldsMmN1SWRDZnJLSTdyYWdjWHJrZXFuWg?oc=5",
 "d": "2026-11-27T18:19+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "2026 New York Midterm Election Results",
+"src": "AP News",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kNmtzQ3FneEs5Z2NHQ2RsRmpqUEwtUUxHRjdId0piWTUxQVlJNGpGQndPdENzZG5GSnc4ZmhJX1lMSHZBekttNm5lTFJWaVAteWNaRXlsX2lMekNIb3BQenBFRzAwQWZqUGRFcQ?oc=5",
+"d": "2026-11-27T08:00+00:00",
 "sum": "",
 "races": []
 },
@@ -109,14 +109,6 @@
 "src": "Legal 500",
 "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPb1pJTWhoT0NiUTNTSnlyWm9KcVc2WDhhMXVPeU9IWnVFMlFLb1BsUXRDcFdTaUN4anRTWmI1RWlUNEdITXJKOVFPSF9kbWZXWkZ4MndCVjJxOEpoQmFBdlk5MVlnYjVReW45dTNJNHV1S0FhSzZUNUhlRloySXFKT1NvSW82b2pybHBubFZSTmpqNUxKQ3FmMVUtTW50b2wxbE5Gb1FQX3BXV3o4R2ZzUDl6WGxBeDdBWDk2dGswQVpOUTdYZUU3bnBDNA?oc=5",
 "d": "2026-11-27T06:49+00:00",
-"sum": "",
-"races": []
-},
-{
-"t": "Trump continues red-state campaign push with days until midterms",
-"src": "ABC News - Breaking News, Latest News and Videos",
-"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcnlNN28zcDNkeEoxdXVJX2E2aS03REx3Q0hSUXRLVjd2aDhQYzVfUkNsQ3U4eXE0aHlZMTZud2JHcFNfZ3hWcWVNNFN5S05HeHRiLTlkTF92YTdpdXZVbkx0NWNic2RzSlJSbGMzaHhMcWRENWw4VS1uY2hwZ1g2TW83NHNXQ0JuZ0ppVXd3YlJZampoT0hfUmZHUWlBMm5nYTBz0gGoAUFVX3lxTE1lSWZSVG4tc0JVWUh5NFFNRVdzbTI2X0RiVFp3N1BrZk1Tdkg1UG9RV3h2bEVQVlBOZVFyZXFlU1RIeVo2ZUl5bmdUUUVIRS1kbDJQS0tXLU9Dd3pnMXRWakxtcC1CWTEyV1dnc0xpeFVtbkd0NzJTTXNMT2xoaG1wWkgzbzlQSnVTTmNBdHVmT0ljVEZKSENfaWRCMVl4bjl5SE93WFdVXw?oc=5",
-"d": "2026-11-27T06:22+00:00",
 "sum": "",
 "races": []
 },
@@ -179,18 +171,26 @@
 "races": []
 },
 {
-"t": "How Should Investors Position Portfolios Before the 2026 Midterm Elections?",
-"src": "VanEck",
-"url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWnQ4NjFZUHZGSkU1dU1VSmtjVVV2ajQzakd1MWo5LURaVk9KTVNLR19HV0RXc2UwOXRqOVJ3dDlUQUFidFVmaTJlRVpCS3hxQ3FHLWFYX1J0NXYzVm1CRWhUNEUwRnViUy15VERnd3FpVDF6dW9zdjNkR2NJOExiX2x4c0c2Yi1XS3oyS0VTZVZ4TTdROXNqNktjell2cWE3N25wNFdYbm1NUzZaWHgwUUpGWElJbTVSYTBYRGJfUzhiVk9FLVFmdUVpb0ZjajZJTDFTbU5aSzlqT1lLWEY4SXdyWDdNNHM1?oc=5",
-"d": "2026-11-26T05:41+00:00",
+"t": "Ohio 2026 Midterm Election Results",
+"src": "Fox News",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE03R05SNHFRTDRvd182ZEdZSEFaSHh6Z1pRaGN3SXdmNzJ5THJaM2NyWTVVaDFTWTBveUM0N3FOa283M2FiT1lBMUZWRktxd1R1eDdkUF8teVpLWGZ3LTFTNS00M3o0YTNvUzV6bXFyR1VhZTg?oc=5",
+"d": "2026-11-26T11:00+00:00",
 "sum": "",
 "races": []
 },
 {
-"t": "Fact Check: Pinal, Yavapai And Gila Counties DO Show Ballots Cast In Arizona's 2026 Governor's Race -- Official Canvass Confirms",
-"src": "Yahoo",
-"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS3JiT29JZVhONnlUZ2JFVGZNZ0lidEhQQ201ekhFV3U3MkUwdzJoU0NkS00zRjBTamFiRWVZeVNFR0FGbEUwWVFEN0UtUThFbEtLMlZVaGVYVEkzdG42U05zVV9vUHdic3g2OWdqZTRTZnlocklfS2xoRGdaNFRRSmhxSG9Yc0xybm5CMk1NcHJrdXc?oc=5",
-"d": "2026-11-26T04:17+00:00",
+"t": "Georgia 2026 Midterm Election Results",
+"src": "Fox News",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uVHI3WWlVcW9NaUhFWGN0NWs4VGZOV0NuVGFzZ2RwTXp5dUtVWE10bkZkcElJSUJ4Wm8teHBWRE9CRS03SDlDeW1EcTFfVUstTVBNdXlZS1pPZlI2TzhvUTdOZGpHMmFfSHNBai1XN1RmTVBrN1Zn?oc=5",
+"d": "2026-11-26T11:00+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "How Should Investors Position Portfolios Before the 2026 Midterm Elections?",
+"src": "VanEck",
+"url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWnQ4NjFZUHZGSkU1dU1VSmtjVVV2ajQzakd1MWo5LURaVk9KTVNLR19HV0RXc2UwOXRqOVJ3dDlUQUFidFVmaTJlRVpCS3hxQ3FHLWFYX1J0NXYzVm1CRWhUNEUwRnViUy15VERnd3FpVDF6dW9zdjNkR2NJOExiX2x4c0c2Yi1XS3oyS0VTZVZ4TTdROXNqNktjell2cWE3N25wNFdYbm1NUzZaWHgwUUpGWElJbTVSYTBYRGJfUzhiVk9FLVFmdUVpb0ZjajZJTDFTbU5aSzlqT1lLWEY4SXdyWDdNNHM1?oc=5",
+"d": "2026-11-26T05:41+00:00",
 "sum": "",
 "races": []
 },
@@ -235,6 +235,24 @@
 "races": []
 },
 {
+"t": "Fact Check: Pinal, Yavapai And Gila Counties DO Show Ballots Cast In Arizona's 2026 Governor's Race -- Official Canvass Confirms",
+"src": "Lead Stories",
+"url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQc21BcmFaNTRRUjdkWXNycHlMaTBDMy1VRzc3ejFnYlpVUWt4dHZBc0lUUF90R3N1YTBSQS03WnFYeU80Q0NEdUhuWjJjYTJpd0Zwd2Rmd1Z0cEwtaGxSa3VHM3owNWQ3UnU2QTAxUUEwTk9pa29HUG1MSmNJbk9yRU9mV2VVYjJnaWhEd1NsbEJCcXRaLVk4cEFIUWItaGQwTmFoeE55SUVHbEZVNFJNTGdDMU15N2FVRWVneUtNX3AyNGZnVThYbXNfUnphd2M3MXdfcy1xUnlVakk?oc=5",
+"d": "2026-11-25T21:17+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "Kathy Hochul re-elected New York governor, defeats Bruce Blakeman",
+"src": "Gothamist",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SRjlfcjdkNVdoQ0FGSVRYVUtoZ2FhSTVUQmdWUjNtZC0yWDJ4YVV4OEs5Z3ljRHd6eVktaU9XeE9fN01nTnFPZHVFMzlFQnNYVEJvMS1NUjI2bWFOcWxUMTRDcEdDX2hOM1Z2Tw?oc=5",
+"d": "2026-11-25T21:01+00:00",
+"sum": "",
+"races": [
+"gov-ny"
+]
+},
+{
 "t": "Latino vote in Mecklenburg grew 128% in the 2026 midterm elections",
 "src": "Enlace Latino NC",
 "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX1dzLWVCcE1JMjNGYUlJUVZoSGlzOFc2TWtiTjJNenhQRExUVUVCRGJlSGZrNXZ5QjlTWHJoS3NQZHlUTGZMclotS2VhLXc4NjhSc1NBY1MtUXp0MV83T3pwdjVHS0Q2YjNURkJzTHZwdmJxZ2o2TUl6QWNxNEN4VU9CYk4yR2h4dUpUbUpFQ3RrUDZqWHB0NDZCZEQ3MnFJ?oc=5",
@@ -267,21 +285,21 @@
 "races": []
 },
 {
-"t": "LIVE RESULTS: Track 2026 election results from across Arizona",
-"src": "ABC15 Arizona",
-"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyeElKejRxUXVhdjBGYkJ3LXVja19FMzdCTmNUdkx2ZmdrbGZuOFZCU2NnNUc5RjczYm5tQUNmUHlMb3pyemFXLUJjY1JORFE?oc=5",
-"d": "2026-11-25T15:10+00:00",
+"t": "Why 2026 was the biggest midterm backlash ever",
+"src": "The Downballot",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ORWVBYUl4Z1N1Y1VwdExlQ3BLYXAzcjhYakwtTkJKZU1qUmxYU3VkRW9oNXhoakJLMjlTQXZ1b1pONnBPa2RuZWhhU2VyMFcyZUNFTHVPNzZlQVpJX1ZyQ2VRWDFhbkpkMDdmZm0xbzJrTTQ?oc=5",
+"d": "2026-11-25T13:03+00:00",
 "sum": "",
 "races": []
 },
 {
-"t": "Victoria Broderick unseats Rep. Scott DesJarlais, giving Democrats their largest House majority in 36 years",
-"src": "New York Post",
-"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVm5rdFFsX0VqMXdBWmtwZUNIcmEzWmpibkh2UXVNWVE2UUZPaXhKYVJzalNVcV9FZ0NKZ3haM05rVlpkbEdJc2VqZGxmS2ZXWHVUYlRlNE03dDIyRExUbmxMNHJfak5BUmw1OG9zelRSVGlJZldDOVd1Y3I4d0pCTzNBdVdYM21KRUtHMHBjWVRmTjFISlc4aHI1eXZqSGNHY3dLMFFLeVBEcG9sU3JoSG5IODUtS1JOdVlIT3BEWVZYaC1wbHZpZVBTdEdCYktYcFNMT1lUZ2NHbC0w?oc=5",
-"d": "2026-11-25T12:35+00:00",
+"t": "Ohio Governor Race 2026: Could Online Casinos Be Next?",
+"src": "Action Network",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wcWpSYmVyOGJ5enVueENmd3FaWFdNanhOTkxaaVotWVlsaGF5MkFrNGxJamVvVVhJdjJqVnpUR2ZaQ01Kc0FWLW00VUdfUG1fNlBpVUNVNGx3RjB2QTNxMlJNWHlPaUdFaXpjU1BpN2FiNFB3dk9ZMVZLRVM?oc=5",
+"d": "2026-11-25T12:32+00:00",
 "sum": "",
 "races": [
-"tn-04"
+"gov-oh"
 ]
 },
 {
@@ -317,14 +335,6 @@
 "races": []
 },
 {
-"t": "WATCH: 2026 Election Results and Speeches",
-"src": "C-SPAN",
-"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sMnZ6NEswbVVLQm1hYXQ0MnFkdUZNMkJlbGtxak0wUFFWS2ZUQlRfamZvVUZXVktHWVVRekRfUVZwQThLVU5zV2x2STlhUQ?oc=5",
-"d": "2026-11-25T08:00+00:00",
-"sum": "",
-"races": []
-},
-{
 "t": "Maryland election: View updated vote counts for Question 3, other midterm races",
 "src": "Baltimore Sun",
 "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX2lOTmluRFJnLW1GRnRYdEhDTm5MSEpLUE9xS2d2cXZQUUMwakZLNEdleHFLTGtYMDUtYWVnMjkzMlFKWUk0TU02aDVicjVQWGRZZ3hnSnRsRzVLRzN0OXh2Z3pib19QWHN6NUlFc09zWS1KUEFFeWM2RVQ3YVA3eW45ZW5nNWxRZjZj?oc=5",
@@ -333,30 +343,12 @@
 "races": []
 },
 {
-"t": "2026 Midterm Election Results: Senate, House and Governor Races",
-"src": "AP News",
-"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EUEZoM3MzbXBaSnZQREppaHRmbDRQWnNQbUdhNFVqNi1qdHUtT01SWHJKTnE0MDU1aHE1dWhya1BWbGg0NWxJRzF1aktwbjVFVUpEaC1R?oc=5",
+"t": "2026 election results map",
+"src": "FOX 2 Detroit",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QS0V2ZUhXV3VXUkxQTGZuY2syVDlZalhwU0xESjFvNVNKRF9xNnRSWmUzSk1SeFR2UzZ5cmlpUEwzMEtFcEJlbFdiV3dZY3ZlSEo4aS1sVnBkYUltaFhzMV9fUQ?oc=5",
 "d": "2026-11-25T08:00+00:00",
 "sum": "",
 "races": []
-},
-{
-"t": "2026 Virginia Midterm Election Results: Latest numbers for November 3, 2026",
-"src": "WTKR",
-"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJdGx6Xy1nRUlfVEpOWGgwaTVORGNBWXQtclRhLW02WGI5cU5xSGxOaEE5NDAwU1E2UXVpVnhlemtWRDE2eTRIYVc5OUJHQQ?oc=5",
-"d": "2026-11-25T08:00+00:00",
-"sum": "",
-"races": []
-},
-{
-"t": "Dan Sullivan concedes Alaska Senate race while citing election probes",
-"src": "AOL.com",
-"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTDUyay1iZVF4VElGSWN3NTV4WmdpdVBobHAxVlNtOXFhbDRCR25JNE4wMld0VG9lX09SUGpCazVYbEtpRGNZYnU0WmJ4cjB3Nkl1M1JjZGdYUm0yV210cVR6Q0s5V0VZZmU4RnlOczJySURyc0c2d2JHVTRBUnk4Z1hVSDJwQQ?oc=5",
-"d": "2026-11-25T05:16+00:00",
-"sum": "",
-"races": [
-"sen-ak"
-]
 },
 {
 "t": "2026 midterm election results certified by North Carolina State Board of Elections",
@@ -381,26 +373,6 @@
 "d": "2026-11-25T02:08+00:00",
 "sum": "",
 "races": []
-},
-{
-"t": "Sen. Dan Sullivan concedes Alaska’s U.S. Senate race to Mary Peltola",
-"src": "Anchorage Daily News",
-"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdi15ZnJ3dndQaWpGR1F4WlpsdUhPbmZ3eHBhdGJHODhIOGw3SDRiUl9jaEE1cVpneHV2bEdNOHRUTHNGMnhhZHdiTGlxck9LLWlyU3RnaDRtclpKYklVTzFacDRuYktPUmVOMkxjdFFxd2tzUjVBLVBfVGp3QVo5NF80NlF5dU8zZFM4ZVJka2hzcUhQNTRqdjRpX0Q5d1lkQWRXemNobWQ?oc=5",
-"d": "2026-11-24T23:47+00:00",
-"sum": "",
-"races": [
-"sen-ak"
-]
-},
-{
-"t": "N.C. Democrat reflects on flipping longtime GOP seat: 'It's a new day in the South'",
-"src": "PBS News",
-"url": "https://www.pbs.org/newshour/show/n-c-democrat-reflects-on-flipping-longtime-gop-seat-its-a-new-day-in-the-south",
-"d": "2026-11-24T23:35+00:00",
-"sum": "With most races called, Democrats are on track for a 260-seat majority in the House. No state felt the blue wave more than North Carolina, where Democrats flipped seven House seats and a Senate seat. In the 5th...",
-"races": [
-"nc-05"
-]
 },
 {
 "t": "Utah’s historic midterm election results are now official",
@@ -429,32 +401,12 @@
 ]
 },
 {
-"t": "Vote 2026: NC Midterm election results certified unanimously by State Board of Elections",
-"src": "ABC11 News",
-"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM2kxeUJ1Z3NGVjNTeUpLcDFuekZQM0h4ckpZb2wxZkRtbDlkTlE2MXVDLTlYbnRxUVE0dy03U19tTEJLVmp3a2ZYV3V5TWY1ZU1ZdEF5VXFoZEstRnBMZUp0MVlXMFY4NklLMG5NYmRKbUgzTXBWM3RLYmtsS3pxa1NkOFU1R3B2eVhWWGJXT1FKUE9rNU1mWThCM1BPYmVTN2tDSXBPdGdlTHJSVTJUQVZtcF_SAboBQVVfeXFMTm5TOVFITUc5MGh2LXVncW9pRktBS2o2a3RDbkFfTmNmamtvMnM2SVpIY0R2TnB2YVdGMUczaVRsTGc4ZzlyLUZaZ1VrZExJUlBTem55QUZzNWpfY0dpTlRpZGh3X1dseXJEaHhrZVUyUmpxamVjbXRVT3duZThNN3hQNWtySTVuRV9kaThwb2xDWGRQNXFScTJOVnBUbmZESFVwZkRBM1kxeHdmazQ4TFpseWRLdGszXzFB?oc=5",
-"d": "2026-11-24T22:30+00:00",
+"t": "5 Things to Know About Healthcare Policy After the Midterms",
+"src": "Holland & Knight",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVEVBaDVpOUIxZnhHODVZWVNhM2FhRW1TSUZsYnVhNVJCd3J6MnNsNWZ1cUU0UHVzRzZQSmk3d3owVzdtRmpqcnVOQ2JjVVMydTdoaFFFSC1abG1vYjZaY05hQm5LVW1TNEF6Zjl2V3lkMVYxWFVKRk1BUzhUTzNFQUMyRWhSSldJYTFWN3BvUk95RHZUbXdodjdoZDRnT2JzVTY0djFFeUxMTDBvMDN1YWZDSTU?oc=5",
+"d": "2026-11-24T21:12+00:00",
 "sum": "",
 "races": []
-},
-{
-"t": "Sen. Dan Sullivan concedes Alaska Senate race a week after Mary Peltola declared victory",
-"src": "NBC Montana",
-"url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaXFaNWNSQjcyZUZpZm5MVXNBeGlKRFdDWDJxZDBiNlFkUGlkeU1UQ2dyTEQwLU5kM1VTYjFqbHBCWGgtVHhxTktlOHNTakNhLXhCelpCdUd5eG1ZcE90cGJFRFdZZVVxS2VtRGVzUTRvMnFOUnJyeVFoWm0wVG1QaGp5WnZtcHFKVUtQSW43cUI1STBHUnBlRXBfdm1NaFI0UjljbGhJWi1GdDNkTXZ5ejJjZjlpRkFJaGdfcGJMUHY1bWtrYzZVX0MxU2o5YlUzRU53cmcyaVEyYmpMNEthMnZncFBrWFU?oc=5",
-"d": "2026-11-24T22:16+00:00",
-"sum": "",
-"races": [
-"sen-ak"
-]
-},
-{
-"t": "Dan Sullivan finally concedes Alaska Senate race to Mary Peltola",
-"src": "The Alaska Current",
-"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWElvYTNlME1TMkVFVXRBX21wdW9Zay0xejFsbEZiUmR1WjlkQUdxQ0QyX3diM2U2UUdFd3U0Qm50WUc5RE9HNWJfTXpDOFo4QXNKZUw4eHpYSFU3cW85cGpUdXhPYmRmX1ZWdnF2ZjJ3MUthX3BlUnFCWDkxSlNPb1dxdGowSjlfMm5vdXhjMnpNVVltNHg2UW1aME1NVUlQdFBEaG14cDg?oc=5",
-"d": "2026-11-24T21:50+00:00",
-"sum": "",
-"races": [
-"sen-ak"
-]
 },
 {
 "t": "Turning focus to City Hall after midterm elections",
@@ -473,16 +425,6 @@
 "races": []
 },
 {
-"t": "Democrat Victoria Broderick unseats eight-term Republican incumbent in Tennessee to win election",
-"src": "The Guardian",
-"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORVRPM3Znb3dubnRhMHBpTWQyZmRyTjN2amxHVXdZNUFYNjVRVkhGbVdTbFNJMlpocDhPSVNLek9naW1CaGl4MDZxRXFpdEFjbXJGellIT3FOc2N2U1hkdEZxaXNKVTdjbFRKRGN2dE9JRlNvVjF5cVlCQVBXOGVSSERXdXdkeEFHRVF3Zm9oaXlHLWU3ZFVDYmdhUlJDZVhRZE5wREhqMHk4UQ?oc=5",
-"d": "2026-11-24T20:20+00:00",
-"sum": "",
-"races": [
-"tn-04"
-]
-},
-{
 "t": "Democrats have now flipped 48 House seats. Here are all the districts that changed control in the midterms.",
 "src": "CBS News",
 "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdURNLUYxNXFnZWE2ektfNDRBQ09WcUltaVIxNnNWLXo0bDgxOHFNb0FkdmFXTElESUFKRHFUa2lMX1AtZVFwVGNUa2pNdU1pQTMzXzF1dVhXM2hVdXdjdUF5dllnZ1FZbXl0M3FLNThDaWFaTmx4OXdhUXREUXFHbGVR?oc=5",
@@ -491,18 +433,66 @@
 "races": []
 },
 {
-"t": "Ohio 2026 live midterm results: Democrat Acton beats Ramaswamy in acrimonious governor's race",
-"src": "ABC News - Breaking News, Latest News and Videos",
-"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMVk4dlZYS19EMlBzc1FRekhVUm1QSm1LejdwRVZ3ajU1MnQ0bmt4cFhZQl9PbWw0N3dZNjFiTTZYcHdJTllzUXpXaEpCRXQyajlpNlRDc0puN05yaHE4dFVqa29FUFlPMTdEaDNQZ3NMNWd5Zm5qMjd3blVFWGhQNzlSa3NEMUhTamtaRm0wdnnSAZYBQVVfeXFMT0t6OVllUDUyNUdyTGFlZER1UTZWaElxRVZXcGc0SVgxZ3JjUS0tNFFwREg3d2FwSldmMk91UDZYbF9IaloyQ3loRlQtcXg3M2wtbXk0ZTZjUWNuZ0xGblhYSVJGTVFyUjFSWk9jenc3SURJZkZGZjJJR3JPTHVPSWI1bWxDM0dfb1lyZ2VrQm5UZjJGSGV3?oc=5",
-"d": "2026-11-24T20:14+00:00",
-"sum": "",
-"races": []
-},
-{
 "t": "State of Iowa certifies 2026 election results, with no changes from unofficial results",
 "src": "Iowa Capital Dispatch",
 "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOREJCYUh3Wi1RVGo2SF8tR3ZwdWgyRGJ1blU5V2h6d1FHQy1fNXNLSm5vdFpqdDd6blRWY3o2LVNHN3VFSlZHaERwY21LSnNKbE9PYjJwbW5ZWVlldjU3MUNLbllWeW84WXl0LTcyZm1sLTRfQXZKbll0dHR5MVdZS0tFV3BuMnJvcHdoT0dKNlhWbmlVZDNpVWd0cEYtaUctMnkta3h2YzNHbDdfellTQ1gydk8yZFJzUlgxTnhMenBzdDdIYzBEbQ?oc=5",
 "d": "2026-11-24T20:07+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "Iowa State Board of Canvassers Certifies 2026 Midterm Election Results",
+"src": "River Cities' Reader",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWjNkaW5ac3BYTTFBTThROElKMjBLajVXNjRqR25UdVUtenktNl8yNDN1eEhDVHR0X1dLOFJzd3B5SGhuQ183X1c2Tk1ESHMwWXBDcUYyRklwTF9YcVZUeC1yM0tYWDhzRU9RQmR6QU12WEh5ei14d0ZDd2pHblY3MlBWb09yVFpMc3YwTF9DQ1U4bTQwckJ2TVFySENFR0otdkVrWm9TMFBjUQ?oc=5",
+"d": "2026-11-24T20:02+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "2026 Midterm Election Recap: What Change in Pennsylvania and Washington Means for Your Business",
+"src": "Buchanan Ingersoll & Rooney PC",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUWRPemNPM2xJVDloY3MtZFNMdElYZnI5VVE0bkpybTgzSFZaNEEzNDhiV0ZVZW85MF9XcGgyWjl0WUtwMVZtaXRFLXBXMUlRejVsc3ZCTTU4eURpOU5ya2FVZXN0aS03NlhKZDZwS1NkWnhVQnc2ZnI4QldVQ1pMeFVuc25ZTno1OXp2b1F5eWFGVFRZRm5seWxOMVgxNUlEcDdGWVhnMWg0eWN6Mjk4V1RlNTduQQ?oc=5",
+"d": "2026-11-24T19:42+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "The Midterms Aren't Quite Over. Here's What's Still Undecided",
+"src": "U.S. News & World Report",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLW5BR0ZRSmpRNGk5eUdWeGpXNllKcUlidGtGUEdlNzRxemV6WHFCRWpqVUFMMWZDMWpLU2FhVG4tQmozc3YtZnhHSEJuMDhtUVo3eWhxbl9VZUdOLVllYVpteWhfYlVRUlgzMS1UdTZFS1VVNFhreThtSTJyOWtpWjBLZDlnTjBBVjZpLW1DRUpKMkMxTEktVGZ3VVJ3MVNYclhRSFJR?oc=5",
+"d": "2026-11-24T19:39+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "Iowa certifies its 2026 election results with 1.38 million votes cast",
+"src": "The Des Moines Register",
+"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYnVMNGlqelYtRjYzdTNqWUVyRjZWSnU5NGVSZVlTdzVGY3h5azFScFhHV2pGNVppNkRDUjFTMGpRcmNpR1NBNUVEdDFoazJwb2hzUXFSU2lqaFY1bWF5T29XWlV4YkNLUFFPWUFCTkNwTmNYM0lnMk5EQ2pFcG5ndFlEYXB4SWx5NXJGZkNoSDZIYW9RSEFKS2pHSHhTSzhtWV9aTHpKeVFqY2pYTlhxS3pwekJWZWZXejVObnVWdHpsckdsVEViVFlqRHY?oc=5",
+"d": "2026-11-24T19:24+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "A blue wave: Were the US midterm elections a setback for Trumpism and what comes next?",
+"src": "City St George's, University of London",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY0FteEplbG5jNUE2WFdyWDA2SlpicUVtM19qSUFXaDhfWjd4VjczQXFlUHNEZG1MTEx2eWdja3lXSi1ickNqUkRXR1NzZjFrazJyTmFFMjVZc2ticktIWlJLaTBMSnprLWxVNUxJclUxWUVEM25hV1g1bVd4dU5FVzdFVFBEaUo2Vk1vYWNka3hFaU0?oc=5",
+"d": "2026-11-24T19:15+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "State elections board certifies 2026 midterm results",
+"src": "Spring Hope Enterprise",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNODVEUlk4a0ZiTnhTRDJSOWl0QUwwWFBxc21fWk9kRnhmbUNtLWV5LUtoRklrcUdoSGxzd0hfUVNwemlzTzNRQWc1ZmlFT2RyQkl3a1gyQWJkQlJjTDlsWDNZUWxjMGVWeEUxSVV3MWRyV2FzVENvaFBERk56YWlsSUtPUmM5el8zTHpDRVRNREFtay1CX0xEVHRkbURIM08zSDc2a3ZR?oc=5",
+"d": "2026-11-24T18:59+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "Ohio Supreme Court dismisses lawsuit on Midterm Election ballots",
+"src": "WTVG",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORnFDOWxtMTQwclpTS2lOV05xV05VYkIwejFkMV9hMGFMM0hVd0NUWklzdWxOYzNwX1FvOUlMbUdGX2ZtSFZuTlF6b1lIQVZlbWtNR2JpR05BNDRXb3RHd1doVnZJY0x6VHdBeE9fWnBkYVU5bjFyR2R3S2gwSzRUTTZVOVlJcHdPVHJJUUdDeGhuRE1BOVd0WkM4TdIBrwFBVV95cUxPYjY0TVFJTGo4N09kRnY2b00yWlpjczY1TTJRRnc4TGNrRnVaejNMS1BPSER1LUFqd2VYVXdjMm11VThOcUctX01aNVVxejQxdXp2SXdLVWZidkNoUGtWQThjX0pwVkpZMlltMFpONDZKek9HUlJ6Uk1wd1FudGQybmhSelQzZ3lrbU9iaW1rUVBCU1U0bDcwcXBuVDdUR1o1TlJuQ09QUFd1LUJQeUs0?oc=5",
+"d": "2026-11-24T18:28+00:00",
 "sum": "",
 "races": []
 }
