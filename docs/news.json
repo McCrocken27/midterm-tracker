@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T15:06+00:00",
+"updated": "2026-12-17T20:34+00:00",
 "sources": [
 "Google News",
 "NPR",
@@ -7,9 +7,43 @@
 ],
 "items": [
 {
+"t": "Midterm Elections 2026: Congress Polls, Charts and More",
+"src": "NBC News",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
+"d": "2026-12-17T18:00+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "Kentucky Democrats exceeded GOP turnout rate for first midterm election in two decades",
+"src": "Louisville Public Media",
+"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd3hOS0ZVTXJWdkNNYXJDTGZKZ084M2JFMGlhV1c3dHYtS3hJd3FQdElTTDVsQlZoZTFoaFd5RmQtOU9VTXgzbFJUbDh6eFJhLW5vRkxwcmRsaXZIZ29mMWZQeEo2R2FvdnNjLVhkYWVXVndTS3I5Mjkwbm5mRlluR2d6ZmlpVlNWS0xMZFA0UWY1VVE3cGpNLWR2S1BjQWJDX1Nxd2d4cTZ1TDBTbWhMLWdFSVlRRm5zYnNXMGVBTQ?oc=5",
+"d": "2026-12-17T17:00+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "No criminal charges in Alaska senate race, state officials say",
+"src": "Yahoo",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX1FPclVicnBIRlpoblBlemtDbUZxSWhaMmEyN3VhR3pXX0VoMUZsZlpuLUM0UnlLZXVQSHFBNTJidWtFRjVWUDJPOW1FX3luai13NkEtOVZTcHVZU0luVFg0YWl1ZjBhdEV0ODJYZ1NKcmV5RDI3cGdCRzJ4bFVXbFJIRzRWRjVnanpqR0xCcHNaTlYwbmJfTw?oc=5",
+"d": "2026-12-17T16:02+00:00",
+"sum": "",
+"races": [
+"sen-ak"
+]
+},
+{
+"t": "Tracking the 2026 Early Vote: Midterm Election Results",
+"src": "NBC News",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5",
+"d": "2026-12-17T14:00+00:00",
+"sum": "",
+"races": []
+},
+{
 "t": "Three Takeaways From The 2026 Midterm Election, Locally & Statewide",
 "src": "Volume One",
-"url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZERYcjBEbW1sRDF2TEFEdU9BSWk4ZEFOa3NFaEFQMkFRVk5HSkVrMTZaN0hYVGEyWFVTMWktZ1RuUUMzV18xa1k1ZEdTcU5sci1fclpHdjlDUlJXNEkzTVdNQXNwRDNkcVMwV21FSm9lek1JMjVIMEMtVjlIaDdnUWlzNU1tVGMzdXdxMGtxMERITW85cER0S2t5WmhidzAwdkllb3BoNlJ0eU5yN29kMFV6UkM0elcwWVVCX1hBY045TkU4TWFTWUttSFBnWmxqaVZqZEJSM2ZSUQ?oc=5",
+"url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxON3QtbzIzVHZrWHA2NDlsLTBMNlFuQVZ6bVk1dk1td0p3SGQtSEFlS0dRRnBXemFGdHVkY216bFViY21iOUEzODJ4dnFSSVN5Q0hMdFo0T0tTWWY5Z3ktMk1scU93ai1wRjJOODd1WE53clRxblpNWG56RXJET2h0SDZ0T1gyUnhLNzdhVWJTVVRmTGw5dlhDcDhSQWhPN0IyUzhidWI0ZGxSUmRLVk9xZHdJbGFMVkNVQWg3WTF2LUR0U0xnLXNYVExFWEtOZlVmbl9FTlRyaHNpaUU?oc=5",
 "d": "2026-12-17T14:00+00:00",
 "sum": "",
 "races": []
@@ -23,14 +57,6 @@
 "races": []
 },
 {
-"t": "Midterm Elections 2026: Congress Polls, Charts and More",
-"src": "NBC News",
-"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
-"d": "2026-12-17T10:30+00:00",
-"sum": "",
-"races": []
-},
-{
 "t": "Amid public outcry, Tarrant County, Texas cuts polling locations ahead of 2026 midterm elections",
 "src": "ABC News - Breaking News, Latest News and Videos",
 "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTXp1UEJOX2x4M1J0MmQyRWlZMmhnM0dQUHFvT3VIN1RESm5xRXBXNVM2elBNZHh0WF8ydDZ4RlFRc2RmaGRxU1lxdXFsRXpDcWlpSGwxQ3hHaW9vYXRGaTJRYXhNRm55d2xRd2dYT3FsUGxlLW1tdEg2anRNemNUMjR6akRGbmFEbHBPOHFxdS1RaGJ6VFdLRkFJd2ZJU0I4NFHSAacBQVVfeXFMTVAwcWRYaHdEOHhrVkk1czZHWEMxUnA4cHlXQ3VnenlsU0JHRVJwLWVkOXI4bDM5VkMzbzk1Zkc1MUtzandvWENGZ2dSdFpsUldxbzZKbUprYlo1Q3dBeXZYLUMyeWlnVWR1S0JBWlhEeV81bTlLWUp3dkhqQTdUd1pNVmVsc1pUUGN6c0M5OFRCTmlNMk5VSnhicHdWcDl6cEpuSEM1ZFk?oc=5",
@@ -39,10 +65,18 @@
 "races": []
 },
 {
-"t": "Tracking the 2026 Early Vote: Midterm Election Results",
-"src": "NBC News",
-"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5",
-"d": "2026-12-17T06:30+00:00",
+"t": "What the 2026 Midterm Election Means for Reproductive Health",
+"src": "ArentFox Schiff",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZkdJWVhFN09na1Y1dGhsTkl0RmVUa2R0SmJoLWJkZTFRajZ6OEtCMkZQNHhaMy15QkcwRjktRngzTnpzdlA3S210bEhxWG9rM252aXBUejlSNjQzTkpnZVoybW8xRVBDaWZnOFRacWpfeW5IOVNJcVpIUGt5RzgwZEJMc2kxcWp4VDF4TUJfYU9yT25QNlVROFhaU1lObXZoX0RtcUNGYlVJT0ZHUWRyMXV3cUtQRldl?oc=5",
+"d": "2026-12-17T05:00+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "Alaska officials close investigation into US Senate race, find no criminal laws broken",
+"src": "The Press Democrat",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ2pXdFFsVGdNV0d3bkJUa0Judk5ZWnhVbFhJRC1zems3dG91RXpZQmpvak5PUlhlTnJxdG9Mc0ZDSnZBVjloOUxYN3p3ZklwMUlvT0FuVzZyMXp6UTVUcWFVcXhPNGZuNUZEVXM5cDZIbnJ5bExSNWxRV2tIMXRVdFJB?oc=5",
+"d": "2026-12-17T01:01+00:00",
 "sum": "",
 "races": []
 },
@@ -63,16 +97,6 @@
 "races": []
 },
 {
-"t": "Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House",
-"src": "NPR",
-"url": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee",
-"d": "2026-12-16T22:52+00:00",
-"sum": "The House ethics committee has recommended the Texas Democrat face a censure vote after concluding he took hundreds of thousands of dollars in \"impermissible payments\" from foreign entities.",
-"races": [
-"tx-28"
-]
-},
-{
 "t": "Alaska authorities end probe into Senate race finding no criminal wrongdoing",
 "src": "NBC News",
 "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN3NsOUxzblVLcEpRMXpUR0hhMmNZbHlma0R1S1M4TVZIWDkzY1I3czdKY2pGZWVHMDVpcWE5elBzSUhMVE9SLVVlYklxR1NPeVNXMnNBcWRwXzRXejdkbnE0RVM5X0VJQnQ0SUd4dHBvMFdkSHhxX2NZZURiNGxtbkY0UDZGOTZLWE5zUXNFdmZMaGY3aVZ1WGtLWXNXemV1a01kbm5tTEZrUlhGMDQ3bjd1ZHpQUFllbnFVSEZhTllfZw?oc=5",
@@ -82,15 +106,15 @@
 },
 {
 "t": "Alaska officials close investigation into U.S. Senate race, find no criminal laws broken",
-"src": "PBS News",
-"url": "https://www.pbs.org/newshour/politics/alaska-officials-close-investigation-into-u-s-senate-race-find-no-criminal-laws-broken",
+"src": "PBS",
+"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaDdlOEozMHhIZnNXRVhDOFZMM3dlb1dRcnpKOUlMNlBabUw5aEphclB5UHU2dFc3djU3Y1lFTHl2eUNBbnZnN3FocWlYeEU3VWZtcHZRYThLeGNQeG5aY0Z3dGowNTNSMmxRN1U2QTQ3cGoxM1pMMl9rbU1UakJCOHh5RHk0RWpxeGFMNmg4Vm8xcEdOWWRlTEFKOVVfMkVaMWpYYkZaem1heHBBZ3FYQmRPRlFIZ0JkVXhCMURpVGxLQQ?oc=5",
 "d": "2026-12-16T21:52+00:00",
-"sum": "Alaska authorities said Wednesday that they have closed a criminal investigation into the state's U.S. Senate election, finding no evidence that laws were broken when a candidate with the same name as the incumbent...",
+"sum": "",
 "races": []
 },
 {
 "t": "Poll: Trump approval drops five points after midterm elections",
-"src": "Spectrum News 13",
+"src": "Spectrum News",
 "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNzhyNkxtQW1vMWsxcXNaQkttelpmUDBHaW1pcFNrMDJHWmRqNE4tM2pLdy1oVk9BMHBDSXp1VWYyeWxqaHlZRXlCZ0NIN29ZNUlueXhfOVdsMXJiUzMtTDFuVnNDdDVOa2kzMTZrbk01UlRFVXdVMUxIajJaV0wtZC1mZzJZbm1Hc041dXkyamh0ZHVaeUViRHJPbGpELUxzWlN2TmxvSFdITUE?oc=5",
 "d": "2026-12-16T21:48+00:00",
 "sum": "",
@@ -113,6 +137,16 @@
 "races": []
 },
 {
+"t": "Investigation into Alaska’s US Senate race closes",
+"src": "Alaska's News Source",
+"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMXBTRVc5NGNYSVhLV1djMWlaelE1aWotUGtCVksyR0lqVnQ4bUd6U1NJRFNpNTJPUV9QOUJzTGZYUy1NcHgxanBLTS1INk9TUjU2TldDLXdqbDdZdUgyRTBOUG12TXJNYVNwdXFHd2oyWXl1b1l1Z1ZlRlI5eU9sRjZSRkVtcF9PbEh2YjFFZ0ZpcDlSQnpWMlJmZjlCX19WSk9TaA?oc=5",
+"d": "2026-12-16T21:12+00:00",
+"sum": "",
+"races": [
+"sen-ak"
+]
+},
+{
 "t": "Alaska says no criminality in same-name US Senate race investigation",
 "src": "Al Jazeera",
 "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZGh0ME1qZ0pDT0M3UU02ck5GWm1BLVJ1LWJ4RktfVnZvSk5YLTFpYlRYdWhYbzZEMjZZZ0Z2YmZmR0dfLWNjRFhETVlBblVKemFCRXhhQzRJOExUVkpMUHV5RVRTd1FQR2J3dVB0SERyWDlLRVpPOVdyNnVkU1lpUHA5UHJYY2RDcS1XWnlKMFZNeC1UT2ZLOGlaVVYzWVp4SWdSZjVaZzYyVXliWm5J0gG0AUFVX3lxTFBGOUFGYmtLcWRoeFdTUmVtdk9IZ0lIS1hNdW1uUk1FRnNsVnBEX1Z2WXhiSFd2LXlRQ2x3aFRyel9NS25BOHd1cWxrSGxwdGdINDVXMUpPVjRDU3RpeElraU9ybDJnZFZGRGxUaFJaRHJDVUl2LXlnbDN4X294VzB1TU1vYUI3cVdkSE9tQks3cUJaZjVXVHhtNzFSQ2YzTFJNelJRaFJjWnpoTlhaU01jdlh1UA?oc=5",
@@ -129,14 +163,6 @@
 "races": [
 "sen-ak"
 ]
-},
-{
-"t": "Alaska Officials Close Investigation Into US Senate Race, Find No Criminal Laws Broken",
-"src": "U.S. News & World Report",
-"url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeDR6dzJGN1pDd0xMZFF6M01rZ0t2NWxkdWx0bDJ4V0dYSGZYanpleXpPNm45ZWYtazFvNW1lVklfdTFnNUdWWnB3bGxHRHRjUS1wYklNQzBONEVhSkZsRVBkWW8zNkg3REtqaGpId0NaY3B5WWMyaHcyM3h0SkZWOXhudWxudzFqdUdnYUMydzdKN1Fla1p0alJuRThlNmt2dS1Db25QOE9uVEdhUXBaWkdYTHBSQlktekNsQ25Bb1cwaU5YTlpuZTU4OUxaSGpya0ZPM1lnSG5WUQ?oc=5",
-"d": "2026-12-16T18:35+00:00",
-"sum": "",
-"races": []
 },
 {
 "t": "Election effects: How the 2026 midterms changed the US state attorneys general landscape",
@@ -165,30 +191,22 @@
 "races": []
 },
 {
-"t": "Midterm voter turnout beats 2022 in Wyandotte County, sets record",
-"src": "The Kansas City Beacon",
-"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT3RsZk9kN0NPLXRKUExFTllQeVNaRFdpYzBVcm1vck9PQUFMaU9lN1RMcWxWUTUyYW5iZ05OU3hMOTFiY1VrYWpyRVAtT3hORzRMbWx0NHpOMGV6Z2xtaVdtZEs4TXpyenktQ2NVUUFmZUNVS05qYXFrZHEzNEtEdWY1NWZERzZ2UzF4c1hBbFhVUW42OXBxTFpWQ2pwZUltREtoYmt0eVhOQnp4cGFaTDJBelRJb3J3SmtaNlYxVlpsQQ?oc=5",
-"d": "2026-12-16T14:50+00:00",
-"sum": "",
-"races": []
-},
-{
-"t": "Black candidates from both parties made history in midterm elections",
-"src": "ABC News - Breaking News, Latest News and Videos",
-"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTWs0WVp1QjJ0QzhUT1dhbzRxcWp4WDFBN2RmUkVoUzVRU0o0ZFdCVm01UVotOE9LcnBONUpTb2ktRlBCRGZSTGFqSk93NzhudmZnZjV4RzladDN1YkFsYlRWU0FXeFJkdTNBQUhrbUI5S3JEME5qUk5PWDFzdnBrU1ZvbUtVSlRDdGZvWWFseGJxQ0ppMU91UW1JX1JlQ1Q00gGmAUFVX3lxTFBqNzAyeXo0SGQwalRKVUNSQ2JFdkFDZmdYQVdkQnlUam9ZOFdsdmRQT1NDaURDUWVXMWhaRWdnZzhVYXRfOWo0M0c0MzQxWl9oNmJMTmJhZjBRcEdxNDEzbk1YVFV6MHFhSzlPMEJ2dUMwU2pwd0FQdDBlZG1DU2hvRG1hVWdvRDlsci1kN1hocFJsdHlraVVvZEVQRk92Z216eXNiSVE?oc=5",
-"d": "2026-12-16T07:32+00:00",
-"sum": "",
-"races": []
-},
-{
 "t": "Democrat Mary Peltola wins Alaska Senate race, defeating Republican Dan Sullivan: AP projects",
 "src": "ABC News - Breaking News, Latest News and Videos",
 "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdWZPM0hXbVNVaUQ2RTZ0cDhMNjRfQkY4bzE4VWJBQjFrWGVMTTN3V0hWdTlBT3ItcFV1NVlUWWt1TXVlRlNySllrQnZta29pTnNTNGh0NzdsWTIyd2MzQlVNclQ1TWF3WGNLMHlZbGJJa004NlhEUTkwOTFRTTEtQVlYRDAzd0NpZnRhZEdjTk9fZkt5MnVjb2RFXzg3MDZjYjZMcVRB0gGrAUFVX3lxTE52ZG9SaEt6bU95dUpRWDZXOENZZjVNeVN0cWVSYnhObEhDN3RTUUxmY2otYW8zZkZ1anhTNXRWdkh3bkNTcHpGNHpYMHhtcXlzNk9oYVR0X1VSakpxZGxZcHhwb2NIZW5PbmNlRU5SS3JWMVdjRkpxVjU5c0JrczkydnE4MmpEbkhGaGRyVzJaOE5NdmoxZXJsbnJ3VGk3S0RiWVcyekNfUktzNA?oc=5",
-"d": "2026-12-16T07:14+00:00",
+"d": "2026-12-16T15:04+00:00",
 "sum": "",
 "races": [
 "sen-ak"
 ]
+},
+{
+"t": "Vance blames Iran war for Republicans' midterms defeat. Trump says he would 'do it again'",
+"src": "ABC News - Breaking News, Latest News and Videos",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWUF1ZW4zbmtvMzFJYkIyWnBjM3dZbWJ0Yk5uUURJQ3E5UEg2NUUwT3B6dy1vSXBrLTFKbE5BOWt3RldIb0dwNzVqb3hfNEtnOXBiYzc1X2FTTkk0eU5rOXZPWVRxdEROUjRfbVY5WlFVM2FuenJ1QWxJc2lRLXdFc2hQSUxjdjltUDc3X01HS3FTcGhMMnZnWDgtX0J2d21JOVFfRTBR0gGrAUFVX3lxTFB6NGhGWlhYeTlUWGFUd19PR1UxUEpDSGd6VmNFWnk4dUtHWmVEeVF2VGYtYjRhbzdwVVN6MXBwVGIyekhWc1RLVkFjQ2tJTmZMLWZQY3hvalRIYmNVbUFyT3hzR2ZvQWZJalE3eTBVV3phVTY5VEo4RldqVzRhRF9SRnV2UFVBUG9fZVFKMzlpd0RhaGlqa3NBcWlycnRJQUZkU1E3NTU0VVRFOA?oc=5",
+"d": "2026-12-16T14:59+00:00",
+"sum": "",
+"races": []
 },
 {
 "t": "Key takeaways from Trump's GOP midterm convention speech",
@@ -251,14 +269,6 @@
 "races": []
 },
 {
-"t": "2026 Midterm Elections: State Results & RVIA Analysis",
-"src": "RVBusiness",
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pUmY2Z1V5blpFSVRnM3lad2Z2LVVjdkxtbFNSMG5EQWF3bkc3eGpTRkFpQm9LTXdQSkhsYVFZYnV2LXRwemtQM1k1OUttNkdSeUNlQ3M4amxWTy0wT2xOazdkUlVzNkp1Z2tEWDFUUS1UMVpqeXRNT0lYaEIyaTA?oc=5",
-"d": "2026-12-15T16:16+00:00",
-"sum": "",
-"races": []
-},
-{
 "t": "Dealers remain uncertain despite clear midterm election results, Cox Automotive says",
 "src": "Automotive News",
 "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb0JKWk14U1pwZFFfaFJsYjdPY1VleFRyWU94a2tDdkFwbHpkcDA2OFhXOTJPWXNTZmlHZF84aGR0OUllVWpkSmpLVzNmUHI5YVFUQ3g5SFozaUF0RzBlTkhGZ3REVzMxSTBiRzVhZW1XREs5N3VqQnFwVi0wQ21ZZHNGS19aNnR2bEx4aWgtR09zZw?oc=5",
@@ -267,7 +277,7 @@
 "races": []
 },
 {
-"t": "2026 US Midterms: What the New Democratic Congressional Majority Means for Energy Policy",
+"t": "2026 US Midterms: What the New Democratic Congressional Majority Means for Energy Policy | Mintz - ML Strategies",
 "src": "JD Supra",
 "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwZDBhWXlDdWxmOHhTWlg5Q1BKWjU1YkFtQXVVY2hoVUlYb3dTbmkybzdTVERTanpjS1BMQXJnZ0hQTzhZX25ldVZBdUQwU3AxUkIwMVdFZHRqb3IxVjZvY3gxc2VXQl85aGVXbFI3VFNGN3JKeFNTbVI4aEM?oc=5",
 "d": "2026-12-15T14:27+00:00",
@@ -367,16 +377,6 @@
 "races": []
 },
 {
-"t": "November 3, 2026 Election Results: Adam Hamilton defeats U.S. Sen. Roger Marshall",
-"src": "KMBC",
-"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU3VPVzZsd3dOU2FYZjZJeU9XMzZGNGdqTnhNYm45REEyWFdOVDRyUUFNWE0zX0lKazJNYnlsNUNpTTN2YmNIdDNSa3V2T2I0TU9ESGIyazQ1LU9xazdIX0VnTnRkRVdHb2lHelV5d1JETkxmckpidElXekJBa2NaS2pUdG5DQkwtYWdnanFXd1hlc3oxVzE4Ylpn?oc=5",
-"d": "2026-12-14T21:12+00:00",
-"sum": "",
-"races": [
-"sen-ks"
-]
-},
-{
 "t": "Vivek Ramaswamy loaned himself $65.4M, lost Ohio governor's race anyway",
 "src": "The Columbus Dispatch",
 "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNTdCNGNrYWU0ZXJneXpQU2ktYTEwNVFJMU9RQ1lrQ2tRMUNfcUR6WEZRcVQ3QmxyM19uT3BUMUFuR3hRQlhtUXR3TlRCeVNnNkFKSkZCUWxLSVBBdUZVWmVQbUhfZmtZb0tzLUoxSUM3aUFRbkVaaElUWTdXMlJQOUFkRGNESkhBRUw0emdEeGd3R0FRY042UjV5N3ZaNVozbXZKLXpyUmpXV09YbF9UaHRKY3J4anJVYUFyRmlsWTRhYVE?oc=5",
@@ -467,14 +467,6 @@
 "races": []
 },
 {
-"t": "U.S. Midterm Elections 2026 – Live Results & Trump News Today",
-"src": "CTV News",
-"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBod0VRa1dmNlQ0czl5V3RwU2huZnpzSTZjUl9ZT0ZsNjltUURVOUxuVHpEbGltRzVxQ0JuOWJpZ09XQWJvNGk2cGZ3V0dMM05fR1pkZ3Fn?oc=5",
-"d": "2026-12-14T08:00+00:00",
-"sum": "",
-"races": []
-},
-{
 "t": "West Virginia U.S. Senate Election Live Results 2026",
 "src": "AP News",
 "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc0JkNjRLNG51RHhrdThOSXRmMU9wSWd1VnI1ZFAwWERUVDJackNncFNfaTVBeG9NSlJKQ2xxOHNmeFllWW83M3J6bXRwZlcxcW4weTNuVjZJdy1SeE9CVlJNN2dMT2R6OTdRMEg3Z041d3ZQMEdWNFV5UVRXMk5wVg?oc=5",
@@ -499,6 +491,14 @@
 "src": "The Seattle Times",
 "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSktFQlFnMl9yT0UtUjJ4aXIxYXpCaVlJVjZGeU9JTTJSbC14STBKel8wUUJPMlBJSG1GdFJRaXhVVDhhajlRRzFjRVZuLVZSMWxlM0hQTXhvbVRwMUtZbkRYNjBLRlNlZW5ldG41NnZmX0dTblk1UVJqNWZoYlgtQjJqMkM3Z2VxYllPWEtrR1E3Y3lGOGhlTXp3SmhBdlYxZ3JKNzVzVEs4X3ZETWxBZEFib3NySFl0WEVV?oc=5",
 "d": "2026-12-13T22:33+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "Republicans win final 2 US House midterm races",
+"src": "South China Morning Post",
+"url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZ3RCRUgyTnNiU0dqTUlCMDFqanBhMmZXZ2dQbERrUm1jY2c2ZS00M0U0MjJTNGdFOGljWUZvTVlhOU9sYzVsckJHOGQtT2FiTWhTa1BURE5LOHNUVVZScTY2eHgyME5RX0ZxSVdUZ21PejBQLS1iWk5nNUZYN2ZQZjZnVWVUc1lVZ3B1QVJ0a01iWnQtTGhMTXF0dThEQ2ZBRkVRUTU1a3JIWDZJT3JmdVM2eUhRa0FnOFlyVTZXVms2NWZna1pzZVQtMGRJQdIBzgFBVV95cUxOTHJZQWVWeWxTd0t0ZjM4YTdrU05pNzl6VHlXTG55eFhmMC1GM0ltTEFnSnRNTUg2eVd5cXZJUk5ya0Z5SzVaT0FMT0xHQ29VbGpFUDhiNmtSeUJ1ZWl2czV3RF9qVWJmZTBnVTNHcW9hYVdmc0U3TXZIYWM1X2ZoZ2VueHpzTTRKbm5aOElIaWo2UjhqLVVEVi0wZE5WUFVvTEYwbWRVY2Fnd0JSUy1RcExzSGptWGdWOUd4MjBwaDQyT2loa2ozZFJUbFhLUQ?oc=5",
+"d": "2026-12-13T19:48+00:00",
 "sum": "",
 "races": []
 },
