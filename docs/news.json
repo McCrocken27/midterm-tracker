@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T19:50+00:00",
+"updated": "2026-12-19T23:03+00:00",
 "sources": [
 "Google News",
 "NPR",
@@ -7,7 +7,15 @@
 ],
 "items": [
 {
-"t": "Trump, again, fuels rumors that midterms were stolen from Republicans",
+"t": "WATCH: Vance speaks at Turning Point USA's AmericaFest conference in Phoenix",
+"src": "PBS News",
+"url": "https://www.pbs.org/newshour/politics/watch-vance-speaks-at-turning-point-usas-americafest-conference-in-phoenix",
+"d": "2026-12-19T20:51+00:00",
+"sum": "The raucous greeting for Vance, which included competing chants from his supporters and frequent interruptions from dissidents, was a sign of the deep divisions on the right as he contemplates running for president with...",
+"races": []
+},
+{
+"t": "Trump, again, fuels conspiracy theories that midterms were stolen from Republicans",
 "src": "Democracy Docket",
 "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTFczTDhsTzlIbWowODFpTVRYdGE0UTFRS0taRTRUclZ2OWxDTFNaeG1jQUdaWER5NVZxYkpCemwwUTNsTF9kRDZaZFQta2NUbTJlZXBkZXktVmp4ZTBiOGJzWFZlQWJoTTVBaFBGTGotMmVVM1hFYy1uSmo3RGtuR2hhc2lIMHVHbk1seFVweG5YbjBmUWJRc1lfYjZoVnFaOGZmYmtiM3JjQ3BDZGlnWHhn?oc=5",
 "d": "2026-12-19T16:44+00:00",
@@ -35,6 +43,22 @@
 "src": "NBC News",
 "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5",
 "d": "2026-12-19T14:00+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "Wisconsin District 08 2026 U.S. House Race Candidates",
+"src": "OpenSecrets",
+"url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaVptLXBJN2dUZjEyWFNBTnJ0UDlvWk11ZmIwQ1Z4ZGExMVh6ZXh4Z05ISTFZYlpNRmdOczltUG01eDhSc05uckd5allpbkR6Vzg3MlVyZHpDM1hqX0JIc2U2THBrVWhNMkVjQUdTbjlEOVJIQjVsV2p1YmJmbUhLTTczOExMQW1iajFWZlpKSE5pWFVWa2JBbVJVNUptNDhVNFUza3d0NkJGVzV0blZYOEtQeU5mdkI2Sk5PY2hPdHB6VmxoNnQ1WHJTS3M5aXNGejhKM2w5NDhfRHNZMFA4QjVGdXAyRnVRZkxYeg?oc=5",
+"d": "2026-12-19T11:48+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "2026 Midterm Election Night Part (1/2) – KVEO-TV",
+"src": "ValleyCentral.com",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQclN2ZG1aZ0FhXzY5QUxtenM5LWthQk9uYTJGZno5U0xhd3p2MHhrYlNsTUF3VHVwM3MxR3VzbXUweE1yRjVJR3dncmZLY1F6M0pHUURDOXUzZ2F3Xy1URl8xZXMyUmd1dTBxN1lXZ29kdXM2LVlXbWk2YnFFRkNUeWhTWEJyZF9m?oc=5",
+"d": "2026-12-19T11:01+00:00",
 "sum": "",
 "races": []
 },
@@ -149,16 +173,6 @@
 "races": []
 },
 {
-"t": "Democrat Mary Peltola wins Alaska Senate race, defeating Republican Dan Sullivan: AP projects",
-"src": "ABC News - Breaking News, Latest News and Videos",
-"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdWZPM0hXbVNVaUQ2RTZ0cDhMNjRfQkY4bzE4VWJBQjFrWGVMTTN3V0hWdTlBT3ItcFV1NVlUWWt1TXVlRlNySllrQnZta29pTnNTNGh0NzdsWTIyd2MzQlVNclQ1TWF3WGNLMHlZbGJJa004NlhEUTkwOTFRTTEtQVlYRDAzd0NpZnRhZEdjTk9fZkt5MnVjb2RFXzg3MDZjYjZMcVRB0gGrAUFVX3lxTE52ZG9SaEt6bU95dUpRWDZXOENZZjVNeVN0cWVSYnhObEhDN3RTUUxmY2otYW8zZkZ1anhTNXRWdkh3bkNTcHpGNHpYMHhtcXlzNk9oYVR0X1VSakpxZGxZcHhwb2NIZW5PbmNlRU5SS3JWMVdjRkpxVjU5c0JrczkydnE4MmpEbkhGaGRyVzJaOE5NdmoxZXJsbnJ3VGk3S0RiWVcyekNfUktzNA?oc=5",
-"d": "2026-12-18T13:32+00:00",
-"sum": "",
-"races": [
-"sen-ak"
-]
-},
-{
 "t": "REPORT: LWV's 2026 Midterm Election Impact",
 "src": "League of Women Voters",
 "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SMUhrYV9QRW1TeEg0dmprOTlwaXlWVm1GRldUUl85cF9pM1pRYmpiWXBSZVpHRF9UNmY0eTlRR2djMmpQZHk1VVFHX0ZSaVNqd1FfQlZTSVkzSWVUM3JOODZrWnAwX1NqbFlMa0U1em5qWmc?oc=5",
@@ -207,6 +221,14 @@
 "races": [
 "gov-ny"
 ]
+},
+{
+"t": "W.Va. Secretary of State Warner certifies 2026 midterm election",
+"src": "journal-news.net",
+"url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPTGVVVUJ2VkNiSERtZnJ3clpnQThqNHNiVkpKRE02OG5WQkt4bU5wZS1PSGo2TFQ2MG94VVY4ZmFBT2ctSGIzWHlfUVgzLUVodC1IYnlwQ0c0bmRFQXByemRmcWVxZ1pNMGVsRWlycmRJdEtqZk1mWEVPR1hEbTN6V1FGX2wwaGdNc1lUdDA3X3d2Rl9wQWp0MTVYODM5R0YyUjJ3aHFwMHZMQXdab1dsRGdPb2k2S2JUNzBfazV5eDIxcFVWdjVPcFhkZmZsWDRxbUxFXzFiNnZkNmFhS25FZExRVlVocW15eEpXRHJzVXZHMzBhVkRoQjRRbHRkRUE?oc=5",
+"d": "2026-12-17T19:11+00:00",
+"sum": "",
+"races": []
 },
 {
 "t": "What We Learned From the 2026 Midterms: Part One",
@@ -265,26 +287,10 @@
 "races": []
 },
 {
-"t": "W.Va. Secretary of State Warner certifies 2026 midterm election",
-"src": "WV News",
-"url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTXFJMzZqYTktNW0yWXIyd2FMNmc4VHk2bVEtYmpQRmV1Tnp0VUxZUmRHckxOSmpGc3FaQWFSQk5mVHUydVVyUEd2NGRHLTF5WllYem15U1JrdEItN19DZGVBaUEzYjU1Sk9UY0RnSk5TTGFqVFJZZ2JmOTY4M3BSdFBLbVMxdGw1ZElUSEtQb0VIcDNjREozSmxQU3lCZVROWjV5NUxVeThYS1gxQndPU2xZZnBwTHMwSEcxcUJhTWM3V1BMM3dsYnBnSGFOV0hFdk5NS1Q1UWI5YTFWQXB2bw?oc=5",
-"d": "2026-12-17T00:00+00:00",
-"sum": "",
-"races": []
-},
-{
 "t": "Alaska investigation finds no criminal activity in US Senate race",
 "src": "USA Today",
 "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQS0tTEM5VEh1ZlZ2VVl5eXR4T3BKRkI1TkJoWFVsRHZ3Vnlub0pPdy05OHNBbWpjdVphVUwzbk02aEdiS20tb1BjTkpyNTEwZWpMLUhVWjB6eWZVdFNydS1wOGNsRzZ5S3lQSlVzUGRzakdZSHkza21SQ3pqRy05alhoblVzV1MxZFl2bHQ3SjhjWUN4TUlWUV9qb2NfR0xUOUdRRGRXTFBvUEFxSHE3MUJsUQ?oc=5",
 "d": "2026-12-16T23:56+00:00",
-"sum": "",
-"races": []
-},
-{
-"t": "LIVE RESULTS: Track 2026 election results from across Arizona",
-"src": "ABC15 Arizona",
-"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyeElKejRxUXVhdjBGYkJ3LXVja19FMzdCTmNUdkx2ZmdrbGZuOFZCU2NnNUc5RjczYm5tQUNmUHlMb3pyemFXLUJjY1JORFE?oc=5",
-"d": "2026-12-16T23:48+00:00",
 "sum": "",
 "races": []
 },
@@ -467,14 +473,6 @@
 "src": "ABC30 Fresno",
 "url": "https://news.google.com/rss/articles/CBMi3wtBVV95cUxQSExKZHFFYTNJeUFydFp4WHEwREwtMDdzVkc2M1lpemVvTnJiNzZsRXAtSjgyVTh1bUkzd2RkaE9JVGQ0QjFXUnVscXBHVGRGdzJQRHFfeHhacGhROXI3YWtRMU1Kcm1NckRIemdXT0dqSG85NlpaNjdWVkF3RXQzbkJIcERRZ0d6aVlOS3drUEU5QUVOZEg2dnZZQ0xlMmFQcmw1TTZnN0RuZnVZeFRBbDFsZWVGQTZCbXpMaldmRjRIalVIVFBSY1lYeXZzbkJ1YWVDOTYzaWM0ZzZFdkliZlZTd1M2dUh1XzdnS2NmeDBLb0NUZFBKVHRCY29LSU1lYU5kZTBodDgtUi1Hd2R3OFI1aHlYRWYwVko1M2w4TzBvZkNaODdLZ3VWRVZDakxDV1I2TTlZZlpERGNKX1JyZHh6YUF5ejFNRWFOREd4SU1VWVVRR0Z4RmMzcDlnZGZIVjdSRUpoZVFGN3E3NjVSdXFuSjBKVDAtbHkxcTFqYTlwT0doQnNwS2ZFS29TaVFzX1lrM2YyZGlnS0pBc0V3bDczNV9Fa2dxaGFVMC1QNnRobFpFTGFkTjlFcHJyLXB3ZE12S0FoZXZWY0NVZExsOTZUUDk0MW5wSzFGMHlzOUZtWXhIRFlOYnJqdGlheFNveUx0U080akVCUkFpblRqemxQTzk5bzJFSXhRa3JiTEQ1YkRPMWh3d3VJRXFCY3BXMjRkRXM5Qk1Uc0V2NHE5d2V3SnJRZVV5MmVLWk4zdnZjcDMtazNzeUtLMVhFLUoyOWdlRUZYUDNUZGk2d2haNXB3eVlIYWtBSXJmZl9XMHpRVkVrSUtfVVBUWmdFRjVtS2pPQm5nRHgtUEZOaGxhRDktQ25kQ0ZiemZ2ZnV2QzgtZjk5OVFJY2tNa3lUSW85UWI4X0RLOEV2LVpXVHB5UFdTVEd6cW1WTU9uSmJWUHY2N3BvVEs2d19vRC1iM3FqTWM5blNYOGc3Z0psZDFLOFN3S2F3ZVNuaTVUNHotRFVPR2pMeDZjMmxOeU8yRjVScUt5akhacm9uNDBHalNqLS13dkh0Z2FuaGRDb2o4bjdOcll0Y0tJV09xZF9pc01NSVhWS3JQWHE3Ulh6MThIdFZ4LU1sUGQtSm5sclFydVJiR3VPYW9ld3lJc3hyWVItRTNNTkZEMk9MVFYxSjZXdmtyNktGMG85N19wMWxEWk9GMmVJcGpqbUhDVEV1Z2R0TXlMemkzeF9YZ3lKR1hvQXpnQ2lmN1EzdUV0TnNnZVJWRHFrVURFLWhKSkIweGlkaFdGeUZrLVJma21veUhVM2hBbndLa1U2NnlZUXhUSUZ4WWVCUnVkQkd3SmxMaGtKVFBBUlI4bURMUzBWS1JOclVrME5pdkdza003OE5qSEJ5NXpQdGRKVTd6ekFySWVVZXFMMlplNUxtdWdyZEpaTHRVejViZFU4MzMwdnFjbGRPQ1J2cW82LWFhSTYtMkhzc3ZlR2VfVng1czNuNXNJMWczcTl2eE05Qk5VQUp2ZFpBTm45SVE3TWZ2bWxLWm9Fckh6Q3NsZ2FDNWtHQlR2YWVORUp4cHZPZkhMdjVpcHhSRFllblpxYW9uaVlrZWt6dDk1Qk9CeFpfOHM0Z25vS1dGMDV2YVBMcEZCaFFqTHJnX1Nici1RWkh3WHJXM0U0SlFOYVZ6dkJ1ckJTaTBSQnBOd2cxenI4dFpDWXdUWnNjcVE0NkFhWk5JamRxNnpnZGdrSWd6WGxLUkJHUnl5VXQ3WVd4amRhcXZHZTBhRUc0STdfelJVMHM5MGVBeGQ2alFCTWJ2UWZmclg3MkYyYlNpZjYtZEEwYlZ1bHFQY014MGMzY2Z1cDdKd2RadEJSRG9wUWJXWkNzVkgxa2V0N3FMOUJ3VVlsZG9vZzRQcDlBZmw4WXRsaHlnSVdFVHZBd3VaVWxjS0I0YnhpMFgtbWlIcEUtTzBlRUJBMG0yemhBdHg5WGtDZ0p3QW15UUk?oc=5",
 "d": "2026-12-15T09:05+00:00",
-"sum": "",
-"races": []
-},
-{
-"t": "2026 Midterm Election Results: Senate, House and Governor Races",
-"src": "AP News",
-"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EUEZoM3MzbXBaSnZQREppaHRmbDRQWnNQbUdhNFVqNi1qdHUtT01SWHJKTnE0MDU1aHE1dWhya1BWbGg0NWxJRzF1aktwbjVFVUpEaC1R?oc=5",
-"d": "2026-12-15T08:00+00:00",
 "sum": "",
 "races": []
 },
