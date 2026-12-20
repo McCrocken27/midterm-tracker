@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T20:06+00:00",
+"updated": "2026-12-20T23:35+00:00",
 "sources": [
 "Google News",
 "NPR",
@@ -31,10 +31,10 @@
 "races": []
 },
 {
-"t": "Trump continues red-state campaign push with days until midterms",
-"src": "ABC News - Breaking News, Latest News and Videos",
-"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcnlNN28zcDNkeEoxdXVJX2E2aS03REx3Q0hSUXRLVjd2aDhQYzVfUkNsQ3U4eXE0aHlZMTZud2JHcFNfZ3hWcWVNNFN5S05HeHRiLTlkTF92YTdpdXZVbkx0NWNic2RzSlJSbGMzaHhMcWRENWw4VS1uY2hwZ1g2TW83NHNXQ0JuZ0ppVXd3YlJZampoT0hfUmZHUWlBMm5nYTBz0gGoAUFVX3lxTE1lSWZSVG4tc0JVWUh5NFFNRVdzbTI2X0RiVFp3N1BrZk1Tdkg1UG9RV3h2bEVQVlBOZVFyZXFlU1RIeVo2ZUl5bmdUUUVIRS1kbDJQS0tXLU9Dd3pnMXRWakxtcC1CWTEyV1dnc0xpeFVtbkd0NzJTTXNMT2xoaG1wWkgzbzlQSnVTTmNBdHVmT0ljVEZKSENfaWRCMVl4bjl5SE93WFdVXw?oc=5",
-"d": "2026-12-20T09:03+00:00",
+"t": "Texas District 19 2026 U.S. House Race Donors & Demographics",
+"src": "OpenSecrets",
+"url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYlhlOEpZNmdpZ2Q2bUd3RkNmcDVwWHUyYURmSUcwRE5nVjMyUS1KczBkM1gxMk56NVJLd081c3ZCanVYVVcwcVRaNjRPVHpzLTFidUpWWDJYRlZwQTdyc2gtQVpidnNRajFRaGctQmVHallHM0tpRXBHaWJpTV9MWnczcUF0ZVU4Z0tBZXMtdzhNTjhDTW81QXBmc01QcDBla3A2U2ZnMTk2MGVOT1VUeHJYYXZyT0dQcDhBeUg3SVhkNTdZN283cndlOHVMM2RuRHVkajc2bnZsOXNucF81YXgyUVBURVpqQldIZVhibVk2YWx3MHFaQnRn?oc=5",
+"d": "2026-12-20T08:15+00:00",
 "sum": "",
 "races": []
 },
@@ -47,12 +47,32 @@
 "races": []
 },
 {
+"t": "Democrat Mary Peltola wins Alaska Senate race, defeating Republican Dan Sullivan: AP projects",
+"src": "ABC News - Breaking News, Latest News and Videos",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdWZPM0hXbVNVaUQ2RTZ0cDhMNjRfQkY4bzE4VWJBQjFrWGVMTTN3V0hWdTlBT3ItcFV1NVlUWWt1TXVlRlNySllrQnZta29pTnNTNGh0NzdsWTIyd2MzQlVNclQ1TWF3WGNLMHlZbGJJa004NlhEUTkwOTFRTTEtQVlYRDAzd0NpZnRhZEdjTk9fZkt5MnVjb2RFXzg3MDZjYjZMcVRB0gGrAUFVX3lxTE52ZG9SaEt6bU95dUpRWDZXOENZZjVNeVN0cWVSYnhObEhDN3RTUUxmY2otYW8zZkZ1anhTNXRWdkh3bkNTcHpGNHpYMHhtcXlzNk9oYVR0X1VSakpxZGxZcHhwb2NIZW5PbmNlRU5SS3JWMVdjRkpxVjU5c0JrczkydnE4MmpEbkhGaGRyVzJaOE5NdmoxZXJsbnJ3VGk3S0RiWVcyekNfUktzNA?oc=5",
+"d": "2026-12-19T20:54+00:00",
+"sum": "",
+"races": [
+"sen-ak"
+]
+},
+{
 "t": "WATCH: Vance speaks at Turning Point USA's AmericaFest conference in Phoenix",
 "src": "PBS News",
 "url": "https://www.pbs.org/newshour/politics/watch-vance-speaks-at-turning-point-usas-americafest-conference-in-phoenix",
 "d": "2026-12-19T20:51+00:00",
 "sum": "The raucous greeting for Vance, which included competing chants from his supporters and frequent interruptions from dissidents, was a sign of the deep divisions on the right as he contemplates running for president with...",
 "races": []
+},
+{
+"t": "DOJ issues new wave of subpoenas in criminal probe of Alaska Senate race, sources say",
+"src": "ABC News - Breaking News, Latest News and Videos",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZTc4V0ZWNm9MTnd6Zkc2UEVWbVFVMnNNeWYwXzBTX1N3ZEdEcUNZQ2w3TFdBQXQtX05uVjI2blVyekxhWGplTFFVRjd6UUlnSXRhTUtIckRKSnpEdDhvMl9YWHVSVUpXVG1WR1RXUDR0RUlWUzVydlBpR0FrTjdVdWFyZm9vQnppeFZRUnhnTWN4cEViZkhGdlMtSHNsUEx6S3NuY1BsTXliQdIBrwFBVV95cUxOcHpZWE1VWEZGWWFyNEt3OUVTUHU5bjhkTTZMWk5uamVveUdxVzlIUVpIMHVaR2RPT1o1M2RxMDZoblJVQWtOS21TRGxNOEFIVU1tY1o5QkxYSGhycHNVOGR6Z2JVYXV4QjM0ZFVyd3dlU1QyRjgyTTJNYmUwcUJYTmlwcTlqQVp4dUpZOHY4aHpBV1BqcXlCaEMybE9FTE1wZnlhaEc2Q3hHSC1TdzdZ?oc=5",
+"d": "2026-12-19T19:35+00:00",
+"sum": "",
+"races": [
+"sen-ak"
+]
 },
 {
 "t": "What to know about recounts in Mississippi with razor-thin margin in Senate race",
@@ -127,16 +147,6 @@
 "races": []
 },
 {
-"t": "DOJ issues new wave of subpoenas in criminal probe of Alaska Senate race, sources say",
-"src": "ABC News - Breaking News, Latest News and Videos",
-"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZTc4V0ZWNm9MTnd6Zkc2UEVWbVFVMnNNeWYwXzBTX1N3ZEdEcUNZQ2w3TFdBQXQtX05uVjI2blVyekxhWGplTFFVRjd6UUlnSXRhTUtIckRKSnpEdDhvMl9YWHVSVUpXVG1WR1RXUDR0RUlWUzVydlBpR0FrTjdVdWFyZm9vQnppeFZRUnhnTWN4cEViZkhGdlMtSHNsUEx6S3NuY1BsTXliQdIBrwFBVV95cUxOcHpZWE1VWEZGWWFyNEt3OUVTUHU5bjhkTTZMWk5uamVveUdxVzlIUVpIMHVaR2RPT1o1M2RxMDZoblJVQWtOS21TRGxNOEFIVU1tY1o5QkxYSGhycHNVOGR6Z2JVYXV4QjM0ZFVyd3dlU1QyRjgyTTJNYmUwcUJYTmlwcTlqQVp4dUpZOHY4aHpBV1BqcXlCaEMybE9FTE1wZnlhaEc2Q3hHSC1TdzdZ?oc=5",
-"d": "2026-12-19T07:08+00:00",
-"sum": "",
-"races": [
-"sen-ak"
-]
-},
-{
 "t": "Amid public outcry, Tarrant County, Texas cuts polling locations ahead of 2026 midterm elections",
 "src": "ABC News - Breaking News, Latest News and Videos",
 "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTXp1UEJOX2x4M1J0MmQyRWlZMmhnM0dQUHFvT3VIN1RESm5xRXBXNVM2elBNZHh0WF8ydDZ4RlFRc2RmaGRxU1lxdXFsRXpDcWlpSGwxQ3hHaW9vYXRGaTJRYXhNRm55d2xRd2dYT3FsUGxlLW1tdEg2anRNemNUMjR6akRGbmFEbHBPOHFxdS1RaGJ6VFdLRkFJd2ZJU0I4NFHSAacBQVVfeXFMTVAwcWRYaHdEOHhrVkk1czZHWEMxUnA4cHlXQ3VnenlsU0JHRVJwLWVkOXI4bDM5VkMzbzk1Zkc1MUtzandvWENGZ2dSdFpsUldxbzZKbUprYlo1Q3dBeXZYLUMyeWlnVWR1S0JBWlhEeV81bTlLWUp3dkhqQTdUd1pNVmVsc1pUUGN6c0M5OFRCTmlNMk5VSnhicHdWcDl6cEpuSEM1ZFk?oc=5",
@@ -165,19 +175,27 @@
 ]
 },
 {
-"t": "AFFORDABILITY PLEA: Governor and legislative leaders say voters sent clear message during midterm election",
-"src": "the indiana citizen",
-"url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQllGWENnRDhwcHZUaXE0RlJLdjNqMWFCUTVoWXlTN0draDBLcThBV2dSTVh3SldtRzRwSnJtbkhOMWZzMG1tQTJyZXZ5ZVByaG9NejBENERxc25lZW1GTTN4ajVvclRSZnNzdlA4MEY0bzJJclJ4X01XMGdlT0ZzTnlLSjFyZTF0MjI5QWdGWjdYUU5xQ2loZVk4ZldFSGtfeVFwX2duNmxyczFoSG5Lb1ZJQThmZnV3ZUtLM3ljb1liZVljQ05KMlNKU0FCdw?oc=5",
-"d": "2026-12-19T02:32+00:00",
-"sum": "",
-"races": []
-},
-{
 "t": "House Democratic Leader Jeffries unveils agenda for first 100 hours of the new Congress",
 "src": "PBS News",
 "url": "https://www.pbs.org/newshour/politics/house-democratic-leader-jeffries-unveils-agenda-for-first-100-hours-of-the-new-congress",
 "d": "2026-12-18T21:17+00:00",
 "sum": "It's an ambitious undertaking for the Democrats, who swept to power after the blowout midterm elections and won a 260-seat House majority, one of the biggest for either party in more than 30 years.",
+"races": []
+},
+{
+"t": "2026 midterms saw Democrat wins in U.S., Oregon races",
+"src": "Willamette Collegian",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR0kzaHUzQkdMaUR3a0hLZlVFRGtCWndQb0cycmljOVNWckR2X3JtSUN2MTNUcTZCaTI1d2dqQnJ5TFhuaFViOFlkTTJDdzd6RVlHbkNlbml6anozaERUR2owZE5vQm1GbDVETlZ2N2RnYVVfanpRSmNpc0ZabWcxTXlwRmFtNVhuN29pamVJSU5QeVVRcVhn?oc=5",
+"d": "2026-12-18T18:54+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "Protecting the 2026 Elections",
+"src": "Issue One",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvN1BZNWYwd3J5UnMwbmY0eVFXLXlFT2NPMDlqbU1QeXlPaUNpUjYwaVNoZnJUd0puSGdXdGFRbnNCUEdmOTlnbjFQYTBEa3JaUDlkUVNnMjZZaFFQWFdOUDMwYzZnVUFmMFE?oc=5",
+"d": "2026-12-18T18:43+00:00",
+"sum": "",
 "races": []
 },
 {
@@ -229,14 +247,6 @@
 "races": []
 },
 {
-"t": "2026 Midterm Election Results: Senate, House and Governor Races",
-"src": "AP News",
-"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EUEZoM3MzbXBaSnZQREppaHRmbDRQWnNQbUdhNFVqNi1qdHUtT01SWHJKTnE0MDU1aHE1dWhya1BWbGg0NWxJRzF1aktwbjVFVUpEaC1R?oc=5",
-"d": "2026-12-18T08:00+00:00",
-"sum": "",
-"races": []
-},
-{
 "t": "2026 U.S. midterm elections | Key Races, Historic Precedents, Results, Gerrymandering, & Blue Wave",
 "src": "Britannica",
 "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EYlpIaENOUE9XLVVMYnZDQ0taQVkyREdmUXV5ZzYzZkQxTGhzbkdMMGhCU0JSeDFWWFUtdnc3M3FoS1QtMkdrbHpCZVFtdGdrb3JGLWFsV2t2blZIa0JLMk9TLWtUTE5tUEE?oc=5",
@@ -257,6 +267,14 @@
 "src": "SILive.com",
 "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTktfTnUzVWRqOEhnYmhPRkJMRW1QR3QwNmVnaF9wNGk5Z0tCYUc2N3lXODRkUHloNE5lQ2NYR3dSZ0pnNllQVnlVaUhjSkRQTEVSa0RCR19nZmpZSTJWMVBLVVcyeHZ0bXU5eW1mbkdoNjZmTm1xUm1FMmJYQWtJQjQtUUIzVXVLLURkNV80RWNjclk2MEkxU2NEeHdrYWlYTi1SRnlsYVQ5cXVjMVcxWHZGMXlPcFFHcXd4NjRKTDFNQQ?oc=5",
 "d": "2026-12-17T22:19+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "2026 Election Center",
+"src": "MS NOW",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BUW9vMlJuMVJzY0NKc3FiQ2IxWlp4a21mZmtMbFFvTHRiSzZ2c3JaMlRkZWNneGV2eWszYmcxUF95UWVmY0Z2bHZ2d1llLTl1bUlkR2R3?oc=5",
+"d": "2026-12-17T21:01+00:00",
 "sum": "",
 "races": []
 },
@@ -337,14 +355,6 @@
 "races": []
 },
 {
-"t": "2026 North Carolina Midterm Election Results",
-"src": "AP News",
-"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jeHFRMnRycEp2NnpoR0c2d3JVTE1LRlVGVk5MX3BWaXBSbmE5MjZLYVllYjJ6dHVKOTZ6Y3FuYm9RN3c2YnB5MkdRdkpMU2dHdkc3Z0pfSnlZZEkyX21Ic1ZOQTItY0dtemRKeUNsUFhBWlFE?oc=5",
-"d": "2026-12-17T08:00+00:00",
-"sum": "",
-"races": []
-},
-{
 "t": "LIve 2026 Texas Midterm Live Election Results: Texas and D-FW",
 "src": "Dallas News",
 "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBITnBLdlpaMFRIcU9VV3VuVy1kWU5uWWNRX1VMMGxmOUxsRGx1ckhKMVlKTlFDcUFURkN6SlM5NDY1QURtRnJ1eWotZ043NHFPYkF2WGNqQmhMaml5bzJVbmFYQXhrSWJ2UjVMZHpPeGIzNk5nM2F1WFNTMmRuQQ?oc=5",
@@ -363,10 +373,10 @@
 ]
 },
 {
-"t": "Alaska investigation finds no criminal activity in US Senate race",
-"src": "USA Today",
-"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQS0tTEM5VEh1ZlZ2VVl5eXR4T3BKRkI1TkJoWFVsRHZ3Vnlub0pPdy05OHNBbWpjdVphVUwzbk02aEdiS20tb1BjTkpyNTEwZWpMLUhVWjB6eWZVdFNydS1wOGNsRzZ5S3lQSlVzUGRzakdZSHkza21SQ3pqRy05alhoblVzV1MxZFl2bHQ3SjhjWUN4TUlWUV9qb2NfR0xUOUdRRGRXTFBvUEFxSHE3MUJsUQ?oc=5",
-"d": "2026-12-16T23:56+00:00",
+"t": "Alaska officials close investigation into US Senate race, find no criminal laws broken",
+"src": "New Castle News",
+"url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOam9BUE5Ybl9wdS1oZDBONzN3aGFWbWJrUDFKaDJQc3phckFEcGNtNVRBZlNpSEpTdUFkMWROY0k2eHdiaFJqY0ZHaElBcjRDV2R0eGpxS3l4eXUxN3J6MGpwbVdiMWJIc0pUak9rNEZLeDFtaG9URFdoeXhCWU55VmFVMHdXM2gtQWJZaW15RGJvR2txWm9NSzJKaEZRLXM4ZDhzdUJ2ZVlqTUZjS29uTk0weHBja3ItTEQ4RDBiNm1MeTRmWHNqNmFFM1c0TElsN09WZkd3ZWtQWHFuU1prdkczQ3piOTNDUENVcGtrMHJDRk5ZdFZFUXpyZ3FUVldHdXg5TkE1b0FXZw?oc=5",
+"d": "2026-12-16T23:13+00:00",
 "sum": "",
 "races": []
 },
@@ -415,14 +425,6 @@
 "src": "Al Jazeera",
 "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZGh0ME1qZ0pDT0M3UU02ck5GWm1BLVJ1LWJ4RktfVnZvSk5YLTFpYlRYdWhYbzZEMjZZZ0Z2YmZmR0dfLWNjRFhETVlBblVKemFCRXhhQzRJOExUVkpMUHV5RVRTd1FQR2J3dVB0SERyWDlLRVpPOVdyNnVkU1lpUHA5UHJYY2RDcS1XWnlKMFZNeC1UT2ZLOGlaVVYzWVp4SWdSZjVaZzYyVXliWm5J0gG0AUFVX3lxTFBGOUFGYmtLcWRoeFdTUmVtdk9IZ0lIS1hNdW1uUk1FRnNsVnBEX1Z2WXhiSFd2LXlRQ2x3aFRyel9NS25BOHd1cWxrSGxwdGdINDVXMUpPVjRDU3RpeElraU9ybDJnZFZGRGxUaFJaRHJDVUl2LXlnbDN4X294VzB1TU1vYUI3cVdkSE9tQks3cUJaZjVXVHhtNzFSQ2YzTFJNelJRaFJjWnpoTlhaU01jdlh1UA?oc=5",
 "d": "2026-12-16T20:39+00:00",
-"sum": "",
-"races": []
-},
-{
-"t": "Alaska officials close investigation into US Senate race, find no criminal laws broken",
-"src": "Orlando Sentinel",
-"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQR01tUjMzS0ZNdjBOeEJnTm80ZUUzZkUyUGVVNHVMS2FFWHVodXZRQ2NjNmU4N3I1aG9kRjVvNEgyTjJqQjRteGJzVThGdnd2cjl1NkYtSnd0azYxWjZpQjhHOEJ2M1VFWG1GNC16Z3RqbUI3RllHcG5vLWxlS2RYQWlxQlY?oc=5",
-"d": "2026-12-16T18:50+00:00",
 "sum": "",
 "races": []
 },
