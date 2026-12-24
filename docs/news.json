@@ -1,11 +1,37 @@
 {
-"updated": "2026-12-24T11:29+00:00",
+"updated": "2026-12-24T18:45+00:00",
 "sources": [
 "Google News",
 "NPR",
 "PBS News"
 ],
 "items": [
+{
+"t": "Ken Paxton Drops Lawsuit Blocking $1.3M in Legal Aid for Immigrants After Losing Senate Race",
+"src": "International Business Times UK",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcVpDU194VjdGWVNxb25zRzVkbENldEZRbm9HcUU3U2FCa19BTnhlZGR4V2FCYjFCU2VaLWF5ckM1LUlSbkdoUG9ZNVhPZFcxd1g3UVZodmpQeUdONWFndFd0NEkwNEFRemZmMkJJOFdZYkNhTHh3dXpvVUJuZTI2ZjJaRzNHSmM?oc=5",
+"d": "2026-12-24T16:37+00:00",
+"sum": "",
+"races": [
+"sen-tx"
+]
+},
+{
+"t": "Thousands of South Florida vote-by-mail ballots arrived late and weren’t counted in 2026 midterms",
+"src": "Sun Sentinel",
+"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTnlMSlFaRlMxc1VCUHA2c1JTT1Y5VHR6bmxrdVJrQ1A3bkJ1cGxiWnNVUTB1Nk5fdEFkQzVSaXFjdmlMMzJLV2llcWJtc3h4bzY0eXAxV0xub2lRYnJhR2EyOWxEZ0tMZURma0xFd1lHQUpMZ0xpUDV5YzF4QVlrZzFMVWVEeHVSbTFFeC03ejdnY3Q1cVk4YVpjNHpOcFBlajI2Ylc1dDlNbVNjNHUyVV9nenFNcjhSSjNhN0RSOEpMTEZZNUdEX3FCOHpONEl2cUxr?oc=5",
+"d": "2026-12-24T12:03+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "2026 Year in Review: Midterm election in Ohio brings Democratic wins and makes history",
+"src": "The Statehouse News Bureau",
+"url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPckJfRWh2TURhdlM1Y3ZPOENOY0ZTOS16M3lLT1NOMlY3TW4xbDdJWm5xT0hGNDNxWXNVRWkySkxvM2c5b3R6NjJLUGlmOFpzQXZrYndXeVpWdDdza2Z6YVNJVGp1cHc3eU5uNWEzeEhFOWZzd1dmeGh4ZHNpRm96dV9Bak1lNGNCVjUyV256UzBWRHRTNmRyM2gyMHhGa1Z1cFpldldtREk2bW1fWjVxVXpPUHUtdHBQWFNOcWVWZ0Z5ME1hc19DVjNBVVpGajFmRXZRUnF5NFU0Zw?oc=5",
+"d": "2026-12-24T11:30+00:00",
+"sum": "",
+"races": []
+},
 {
 "t": "After Democrats won big in the midterms, there could be more swing states in 2028",
 "src": "NPR",
@@ -27,6 +53,30 @@
 "src": "Reproductive Freedom for All",
 "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWG1UZmVCMmo1M0JHTjBlek15R2RKN2gtYjkwbmlRcWJubG9TSl8yRlEwVzdHazhCT2FpMXc5SXdxNWpQQnd4eF9tbGpIb3Z6cVVQRUJabWJCUmZFSzQzWFI3My0tVHNOYW4yYndoTmpqRmd4Q3dlSW9tZ3B3SFFQSFluTEpGN0duVjZ1UlV1WmVWc1ZWaGdVempNTDlmdDRyaEJfbjdfM0dmXy1lVjUyRmNyYjJyMy0zakh0UnUwMnY3VVVTWDV5TVhuN2s4YlM3VVB1Tg?oc=5",
 "d": "2026-12-24T05:56+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "Why Trump is going to Republican-leaning states for midterm election rallies",
+"src": "ABC News - Breaking News, Latest News and Videos",
+"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZm5UNi16TTFDeU82a3M3OXhkNlJZbjhMTUIyRG54dkNZUVBhZXZYdUdqZ3Bua05QcnJDOUFKX0lxRnhCV01wallrZXZpVTlzVmVrUFVJMVBWNHF5WVVsQnlyQVFXcmxNWnV5U3lRUUV5TjVaVG96N2hxZ010dUlDLWs4ZDF6ZG1zOWNrRHN4Skh0bzJCZ3AyTnpTZEhualoyZTNqNkFHc9IBrAFBVV95cUxPcHRlSHN4LXhnay05VFY0MURMMFdoRy1MOHQ1NkUteE1sV2dwN3pvTGVvWWo5TnFGa3lOREQxNGQ1ZkVvcUM3eDFoeExja0R5SV91NTk0anFseWNuaF9zRFdDZ2JDbnhxcE9KcHhLZXdCQjQ1WHNFZHp4d0VXMUlsQ2RrY2g5ZGxxVmZVaGNBdXFMMWhIUEVFeUpzZ21HZ3FQQUtmRjY5Vk5CLThB?oc=5",
+"d": "2026-12-24T05:13+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "Hand recount of Texas House race finds Republican won by five votes",
+"src": "The Texas Tribune",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNTNmeFBLWTBnUTBiaEc3SmU1cWMzTEFYazFUbVBSVVZKSEZBX0JsWnYyUmZodlRLZzh2UXMwOGxidEV3MUp1VTdXM1IzWEdkREtDLWpXLWZqUlA4U25RbWRZM1FCbUVfTjJubmRBaDZJa1hNY1NFeXo0N2lGWUVvV1hralUzWXZtWkM3MHhaQmY0YVV4YUVDVzJDSmF4YUhMZWJUcFdIZGs?oc=5",
+"d": "2026-12-24T01:39+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "Trump administration seeks Texas' midterm voter rolls for investigation",
+"src": "San Antonio Express-News",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZE1ZUDlFeHNSaHVUV1RTSnlGQ1Y1THpOajRZQXN2VkhfS25Kc3hhdmtIOWJkbUI0cG9fVEhOUjQxblV6UVNWVy15YjRhdmVGSFpCSmFxaDRPLUJfLUpuU0I3enM1N2syMEFGcVg1dDVXWkd4OFBvNDNjZjc2ak55X2Z2Y1FBZw?oc=5",
+"d": "2026-12-23T23:08+00:00",
 "sum": "",
 "races": []
 },
@@ -157,14 +207,40 @@
 ]
 },
 {
-"t": "Court dismisses Trump administration's attempt to block Mary Peltola's win in Alaska Senate race",
-"src": "PBS",
-"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTy01WE9YYUhfVGxra1hXTjJpTzhiMkc1YjFIMm9oQ1ljenlrLUowc2ptTHpneTc0WFg4MHdtWFhncjdrTUVrNUNERmo5dGhzRTFKQlFkdV9vc3pkUTRwekZyUm02d00zNG5ZMmo4czNPcGZhVjhIQW81NzVuZTN2Sl9nQ2M2TTI3dTFfNnhBSTJ0MUo1cWlRcWJNRWNDdkh3bXBkdWxYdDdiTG5rSHF2ZFBSSHQ1T1VTOURkdHN3X0Jua1puNVI1eEJPa08?oc=5",
+"t": "LIVE RESULTS: Track 2026 election results from across Arizona",
+"src": "ABC15 Arizona",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyeElKejRxUXVhdjBGYkJ3LXVja19FMzdCTmNUdkx2ZmdrbGZuOFZCU2NnNUc5RjczYm5tQUNmUHlMb3pyemFXLUJjY1JORFE?oc=5",
+"d": "2026-12-22T18:42+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "Mary Peltola | Alaska Native, Yupik Tribe, House of Representatives, Senate Candidate, Facts, & Biography",
+"src": "Britannica",
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92N0FJZENqSDhaTVhWZzVOQU5STXRMTjJxWkQ1RE9PaHg3U2dBcnJSeUIzNjhPMlYtX3NRbDViUFlQUnhSVzhhS05pWGV3RGUyemJVY3NQZl81NzQ1Qnc?oc=5",
 "d": "2026-12-22T18:36+00:00",
 "sum": "",
 "races": [
 "sen-ak"
 ]
+},
+{
+"t": "Court dismisses Trump administration's attempt to block Mary Peltola's win in Alaska Senate race",
+"src": "PBS News",
+"url": "https://www.pbs.org/newshour/politics/court-dismisses-trump-administrations-attempt-to-block-mary-peltolas-win-in-alaska-senate-race",
+"d": "2026-12-22T18:36+00:00",
+"sum": "A federal appeals court is dismissing an effort by the Trump administration to block Democrat Mary Peltola's win in Alaska's U.S. Senate race.",
+"races": [
+"sen-ak"
+]
+},
+{
+"t": "How much money are candidates raising for the 2026 midterm?",
+"src": "USAFacts",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdjVIdHpfLVNsVFNIbktia3JUN1BkMHlGN2JZd1NQR2xXUlJjZDBTcF9lckV5SG5ESEs0VGFPWXZXZnNXLUs2dEktNzBaUU13aG9tVkJIRkRrWUs4b25rTWpBcEpHSG9TdjNaY2x0R0RWdTUyUXN1UVNVVm9tRkQ2SzVBVERjZTlnLVJ0NEE2clpKeXFlVG54ZWRwcTg4VUJScGc2WnpMTVo?oc=5",
+"d": "2026-12-22T18:06+00:00",
+"sum": "",
+"races": []
 },
 {
 "t": "US consumer confidence falls in December as midterm elections euphoria fizzles",
@@ -176,8 +252,8 @@
 },
 {
 "t": "Schimmel says he won’t contest election results in Ohio House race following Lucas Co. BOE issues",
-"src": "KWQC",
-"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPblZqQ1BvS2RHLTU5dThtcGUtcy1yMFQtdWZUOUhOdUhEQzFwX0hLZmE4Q1FRUU5sbE9HX0pMQ2hkZVRfeEZOenpSeng2VnRnVXlvNk11djJ0TXRUX1dtaEdTcTRMMzVISlVlN1JqZ3k4MnQwdzQ5dkV5cFlzbzljTmtIeURiay1acmFud1ZqbTgwLUgtOUQwM1lSMFExcmhBZmcyY0J4VzFKYmhJWjM0dmdRRHM5b3Ztc3QwYWNNUVo2NWRHS2x1WEg4cw?oc=5",
+"src": "WILX",
+"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQjR2bC1EanllRjNLVWZIOHVRbkszNDZfVkpRS21mUk12UFozamxXTXJfZnh4eGdDQzhmdmQzUlR1OFZqZHZFeXhnUUFZcEZLQ1VOcm1Tc01KNnRmNmVLSUdmd3RsODZWTjd1TGtwVDg1eWtJSW03X2Fsck1teGxWRUVvVWdrRE41NnFHZmNsaWFxeVVFSlVfaWY0b29TdnBfd0RlSUVXMnBqMjF5OGR1SzNSSmcxaUJfU1RFVDFTTDBKT0RJZEx2aG15dw?oc=5",
 "d": "2026-12-22T17:19+00:00",
 "sum": "",
 "races": []
@@ -187,6 +263,14 @@
 "src": "Cook Political Report",
 "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObFJTNjJqY3hZTEJacERUamE1MVpKakYwZWdiMFlQV2x0ZEQ1b1lyck1PRlpUeVBHYTN0ZmVzTDJERTBidGJrRm1UbndFSWdiazNEZXNYX3NyY2dqYnBRTnlrRl9OblF5bkxBcmNPVHJFai1jdTByVGJOaTdhYWNBN1drWUlJeHRiN05pemxPVlZTOThwVUtkYVkzX0dnYTQtY3NOOVFyZw?oc=5",
 "d": "2026-12-22T17:05+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "A Depressing Statistic From the Midterm Elections",
+"src": "DTN Progressive Farmer",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdXRjLTJNUlFWU1pjeTZwSkFGSWtFS3R2R0NGc2VmcllXRUVCbkx3NC1LVll4eFpXRjBJdFBGNTVoSXBJS1prZVN2dDRielNJMGFWaDN3b2s0ZDBBbERvSXpJS3V6N1BCc2hpakVQSk5XME9BRlY2WXhaeGtxbXVNY3FIanN4eEUwV2Y3SG5VUEYyWnZub2lwT2p5UQ?oc=5",
+"d": "2026-12-22T17:01+00:00",
 "sum": "",
 "races": []
 },
@@ -247,33 +331,9 @@
 "races": []
 },
 {
-"t": "A Depressing Statistic From the Midterm Elections",
-"src": "DTN Progressive Farmer",
-"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUW1rbFFkY0lxMncyWG9zbU1xWGlWQ25FM0RxMG9QblNsQU1nU3NyR19rZjg3NTBfYTh1Q2RzQmFaQmJFWjZab05fOElaTzdOdDJMOThNQVMtX1dfWlZMUHhIWU1rVjJSQ2ptNVU5LTVwOUJqNjZ1S3ZTLTdidVVUaGcydTF4UTJJd29FSlpTV0VNa0FoNWloMQ?oc=5",
-"d": "2026-12-22T14:43+00:00",
-"sum": "",
-"races": []
-},
-{
-"t": "Chastened by the US midterms, data center industry tries to win over wary Americans",
-"src": "Reuters",
-"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTVIQW9jSTJuR1l1M1dIdi1pUFlGNWR1YW5iZFYtcU9NcnF2c1FSNG9hNjJ1dndhQWFDQVlRdWNGa2dmSXg3U0gxYmF2S1ZjZjVaTEhQaEZHU2dGdzk2YmVFQmQyV2YwUjh5ZV9Db0ViT2V0QU01M05KRVRvemdLblhvemQzaUo1N2xOY19mbEJfbUJkMGVDWVI3WkI1eFpQV2JSWkN6anVIcVJBUU1qVU9iTjRlbGlqM3ZkcQ?oc=5",
-"d": "2026-12-22T11:14+00:00",
-"sum": "",
-"races": []
-},
-{
-"t": "2028's presidential swing states could be larger after Democrats won big this year",
-"src": "NPR",
-"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVW00YnFFWUVyNDV3M0lPWkRQTjhZTW9DUUJDbkJHX2FtcFJQazJmQTNEdTNEdlByeHVWWUhKRHpCY3pvNVNjTE1FQzNNNmJXTUdnQmJKWFE0WmtzSHpsRWxKdGVSQjFRVUE4NXN4Ml85T2lJTmFaTVlnSHhzbl9GVTdaSk10ZGRkdG5j?oc=5",
-"d": "2026-12-22T10:00+00:00",
-"sum": "",
-"races": []
-},
-{
-"t": "2026 Midterm Election Results: Senate, House and Governor Races",
+"t": "2026 Arizona Midterm Election Results",
 "src": "AP News",
-"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EUEZoM3MzbXBaSnZQREppaHRmbDRQWnNQbUdhNFVqNi1qdHUtT01SWHJKTnE0MDU1aHE1dWhya1BWbGg0NWxJRzF1aktwbjVFVUpEaC1R?oc=5",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXZmpsZ3hhUzB4QUo1cVdmaGFCWTZTR2lhN3NRNzFFZDNaSXI2RGJxYzBwTy1SYVNFZ3VKUFZnMS1RSE9rTG01dkZFY1R4dHNHU2VLUTVCeHJYM1J4d2FBS1g3VGxySklybkZv?oc=5",
 "d": "2026-12-22T08:00+00:00",
 "sum": "",
 "races": []
@@ -287,20 +347,32 @@
 "races": []
 },
 {
-"t": "Division among conservatives on display at AmericaFest 2026 following midterm losses",
-"src": "The State Press",
-"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb19XVHNlZTBSNXE4RUdRRGZ5aXpBaVZudXpORzljY2dnRjhpMnEzOF9WQms4OGI2WFFYMjg2d3BXQ0ZfSlU0cWxUSDlOZ3drZm1xRGNmS3dtYURLblBJOFhIZ1Z5SGdrakkzb0R0bThlNVB5U1BFOVQtNUtIbUdzQ2NUWnRhN3JBcHc?oc=5",
-"d": "2026-12-22T06:56+00:00",
-"sum": "",
-"races": []
-},
-{
 "t": "‘WELL LET’S TRY’: J.D. Ford prepares for Capitol Hill after turning 5th congressional district blue",
 "src": "the indiana citizen",
 "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR0tmY3NqeU4zQWRjWHBfOHVmMmNXbDVsVlN3R2xPMVFlWWRzM2c0MFRoOU1QdFJxT3B6SU03ZmctSjVFQ3FLZjZfSmgyeHVnenpudVhxblY5TkhpVGZUSDZHVUNDRVpEazNsRXVINk5xVldsYS1nc0JSYzhlTHB3NW1veElGbnRITGtNQVJmclR4Z05MUkNrUHM3RHRWSFdQM1JjOXQybTJfOG9DRXB6UmJiVGRVeW1EaFZpNi1MUQ?oc=5",
 "d": "2026-12-22T05:53+00:00",
 "sum": "",
 "races": []
+},
+{
+"t": "Federal appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race",
+"src": "NBC News",
+"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaGpDS2l3SXpRc1dpNjRQZDdTejVLVjBhdEF6cTF1amZlWWlhSDl6SHY4RGE1ZTV5cXNiSWNvYkRNaUVNanFIdFpOTnROdWljUFpMQXR1elRjVHVHdmllZTd4d1l1c3dPZXAtS2VtdHFSUUlzT2pGQWduMFJfLUR2VVQ5ck9CdWxqS3lROE5GeVNDUW5pS0F0ZWhwdkhvYXF5VTVaNFIzc0o2cTRjdTBlNWxUOGU3M2h4TTE5R0p1TEVXcVkwSUxR?oc=5",
+"d": "2026-12-22T01:55+00:00",
+"sum": "",
+"races": [
+"sen-ak"
+]
+},
+{
+"t": "Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race",
+"src": "The Killeen Daily Herald",
+"url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNeXdmNHdfMnpubjRIN0haTEdkZmFLZExyenZndXkwaC00aDg2WlF4ODJ0d3RqMDVRUzhSaklBNVhqdExxWFlOZU5naENGa1JWNHhMdEFXT0Fzc0J4eHJ1Zm5HWGh1Q3FHQTFKY2JEQmtadFFmdnNkWklsWnl5ajJSTVJYQmRXZ284LWVJMGZlcnFxZ0FxMmVab2J2VlpjRkVUUXZIZXREUnlIc1l6SGpEZHhkYjU3SExaNExsY2VOUGswYXJ4ZVg5b3cyRnlzcXNDZmcxaWVMX1FOcjdocFVyeTg2Y1NtSDFsMVNDLUotc2hvcDdLMllkcHVfRjIyU3VsMzMtWU9pSmotQVk?oc=5",
+"d": "2026-12-22T01:42+00:00",
+"sum": "",
+"races": [
+"sen-ak"
+]
 },
 {
 "t": "Gov. Abbott sets special election for North Texas House seat after Democratic winner ruled ineligible",
@@ -371,13 +443,13 @@
 ]
 },
 {
-"t": "Here’s who Minnesota Gov.-elect Amy Klobuchar is appointing to replace her in the Senate",
-"src": "ABC7 WWSB",
-"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYlVDOXpyUFlkVkVLT1lYQ01FRlBWTEZkNTZObVlrWWpZTEg0VUFhWk5id1dVTUlmMlJNY3R6bVMyRm5xRlFMVWpIMkVibEh5QU01RlRvRjFZeEYteVloWnk1QmVXUmZmeUo4d05HVGNEZFVXTkZSc2UzU2xhQU1md3VDcEJPUU16M3hvUHJ5eU1FdS03N0xDRG5BWkZmNHB6clFlUEg3b1o0MmppNWNVdWhqZEFHQdIBygFBVV95cUxNeXlpUFp0UEdxQUtPYnJIcFoza05weFhvYWhjSjBvdFlmaEswXzNndHVPRlRGQ2pjV3k3M29MY0lRNklraVFra2hnVjY3RFRMYnZFR1EwZmRjTXdpVW8xTGRJTlBWMEw4MGNoRzZTNm9tUXpXemxFOExtLVNZTm9DSjNzc1Myc0VHNkVvWlllOWs4Sk1FLVdMbTZPRnhubDU5SVE5c2o0RjBnT01zV19QazNTaEVDTnJPcll6U3ZzQzlFeTg3YTBqbzd3?oc=5",
-"d": "2026-12-21T15:52+00:00",
+"t": "Minnesota Gov.-elect Klobuchar appoints Democratic US Rep. Kelly Morrison to replace her in Senate",
+"src": "CNBC",
+"url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQVNHR2xLbjdQaEdVcGJ4S01PaDlsU0l4dlNuQ1hYX0xfb3liLXFQRFFqVUJlTHcyUEI1MGZBX1g1N25UYkFhX2VaTHl1RnlfWlpGMHJRRVJtVnp3dUZsVHVETndhRlRJc0ZxVU52RVVtX0x3YXlpaGt1RkhCNXNDRW9nS2xiTUN2TEs4QkVLQVZmUlY4R2RVN1hBaW5vMkpLSTNySlNaLUZEaEVSVjRQMlNLNWxGenQzOUNVT2FwdGd4OUlxN1Fnd0N1anpXd9IB0wFBVV95cUxNVWJ5dEpyS2l2Z01kcXRBck5IUlZEanpUM0NjcTNqZFNvYkFNVnM3M0JJNWtOZTVrLWg1Z25Ec3hzZE5vVVRIUHd0VHFIU2ZWNEd3bEROamlPZTFyWVI4NVJOTkRTcFNHX1BoVTRxQnBGa0JlYkFnNXhSSDMzRjNvLWZ3dXhSRXNuN3NfMkNsSEk5M1R3SlI5VGNDWUZjald1TE5FRU9BTGZHclZla3d3RkJNOVEzTjdzV0tNZC1qa1A4NDNCdkpaU05Yc01kX1BXSEVR?oc=5",
+"d": "2026-12-21T15:27+00:00",
 "sum": "",
 "races": [
-"gov-mn"
+"mn-03"
 ]
 },
 {
@@ -413,16 +485,6 @@
 ]
 },
 {
-"t": "Kathy Hochul Endorses Ocasio-Cortez in Senate Race",
-"src": "Political Wire",
-"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcnhNb3VQdHB3TzJtdnUzOUVGOGFWYWlwSFpWZ2UzSk1wUk80TTN1U1c2em1RTHdrUl9iaGY3Q1ZlU3Rjak1oejU3V2c3bXJseEVPeTFyT3U3UTk5NzhqczFXeW1LazRFWmdNOHZNajBDaVJfb3hPY3hOdUR5XzJLREt0SnBjSFZUSm5CLWxxOGdnQQ?oc=5",
-"d": "2026-12-21T12:32+00:00",
-"sum": "",
-"races": [
-"gov-ny"
-]
-},
-{
 "t": "Where Wisconsin Democrats scored historic landslides in 2026 midterms",
 "src": "Milwaukee Journal Sentinel",
 "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYnROeUZveUxLYzQ4UHdmYzB0UFlzWFVjUHJvalV5VnlVOGxkRGlVY1Q1VEoxb3o0el9PM21DNGlnUzZacm9xUkdlQXhxZWJGem8teGhUUlZfYWNGUDN4ekk3MndNQTJ0WG50U2dsTkdVR0NFeHlsOGItZGpHaFBwMGNpUXlUZmJCejJQeTVMS0xkaXVXSjd2X21hYVhjNFliN2ZTYzYzdy1KZFNtWnpKbVBOWUtqdFB6dFM4QjVtTURQdVlYZkpkUHZLNXcyTnBwNEg3LW5EWTZOeHlYUTBpdQ?oc=5",
@@ -453,66 +515,6 @@
 "src": "Georgia Today",
 "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPblVEVzFlVERqb0d1czA1NW5DX3pPeHZoWkt3dElKUU1DTWJQdTcya2xMMDlEdXVtbU9BX004ZlAtb3psa0Q5WXdrOTR3a1E5b0s2eGZQQl9aRWNkV2RaZUNJV3hWSTdHM2w4LXVnckNPdTZtbWRhOHcxYkZQaFU4RDRJNXMxcnQxR2t3TDdzM0pXeWlYOEZHd3BsN1hxd0hRQ2NSV3NtaTE1NXZDRDhNd0I1bmU1T1BIUUNteHlHd3BYRnpf?oc=5",
 "d": "2026-12-21T09:28+00:00",
-"sum": "",
-"races": []
-},
-{
-"t": "2026 Kentucky Midterm Election Results: Latest numbers for November 3, 2026",
-"src": "LEX 18 News",
-"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lVjZwUXpVMjVGS19OSlNFeW1yaDRScUlSWjJLdW5ydFZocGlhcGdBNC1uNmtYQW1xOVYwNHFubXltM1hYbEZmN2pYZFEwZ1U?oc=5",
-"d": "2026-12-21T08:00+00:00",
-"sum": "",
-"races": []
-},
-{
-"t": "Ohio Governor Race Odds: Dr. Amy Acton Leads Race",
-"src": "VegasInsider",
-"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcjhlSWtpbmJIQldjUU5CQ1hITTFzNkpkamVpa0xyZzNWOWctbWIwQkZvOE5CZFpyYjFTNlhnZzN0MDNEaFhPQ3pIZ3lPM1N6MDJQVFd0ZEgyR2JrbXNaMG44X0JEY25QaFNhTUx4YndoQ180TXZid05SWUI1dVRkTjRSVVhFWWdYdFM5Yjl3RF9kUEczWFE?oc=5",
-"d": "2026-12-21T08:00+00:00",
-"sum": "",
-"races": [
-"gov-oh"
-]
-},
-{
-"t": "Trump submits report alleging election fraud and foreign interference in 2026 midterms",
-"src": "Firstpost",
-"url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbFVpT0ROMng2ODQ0NHFuc3pUVm9TRS1oQ3RqaDR6S0c2Nlc4cm9QbExVNGNLVk00VFV4V1U4NWpaSWxDcW4zVENMMVc0UkRKQS12TEVreUI5OEM4TEZtU2FEZFhYUm9qbF85RE9OeGJTOVpwc2xnOTMxUnVWckdLZFVaaGw5cmZqREdWTUV6WnhGaGxRZXpjOUFVa0JoSjlVeFhLcDk0MGtMOWctdWg3Tlg4a1YzMFRnNUJyZEFvRi1pMkdoNXE3d1E4VzJrRVo5Z2szT0hDMDZQa2lvMXRR0gHkAUFVX3lxTFBsRTdfbDZfdWktNWxtY0h2Q2VWbVY0LUlDdlpMNzFRMWUzRHp3dG5LV1Q4ZW1YdHdqUlV4cFY3V0FRM2xheVpCamowYlNWMG9JN3F1amQ5ZmV4ZU1ET0YxTHpTNkcxaTh6YTE2Ymo3VGhYSkNsaVVLLVQtVzVUNFJ4WTYzZkhSYjdSZTAzbmhoUldCazBRQ2UzN2N6Q0c3emE5YzhWV0wtYzFBNG9iZmVyTUJEQ25mUFNlMFd0SFY0cW5lQkdXQXl2T2kwbHd1dzVyQzlWZVJxX2lnS2dUYmVfeXNnaQ?oc=5",
-"d": "2026-12-21T06:50+00:00",
-"sum": "",
-"races": []
-},
-{
-"t": "Trump Claims Midterm Elections Were 'Rigged,' Without Providing Specific Evidence",
-"src": "news.sbs.co.kr",
-"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1heEc1TndqZVB3Rkx6Q2pKbFJJMFQ0My1pS3IzRzFzd1drTWdkT3ZsMU9Rd2ZoZVFqNWZQUDZfdEUxOFFmTlNEU25zOHlIUkd2T0RNU29sMk9heEpla3JvcHpCM214aUlFQlZQN0VR?oc=5",
-"d": "2026-12-21T06:04+00:00",
-"sum": "",
-"races": []
-},
-{
-"t": "Mike Johnson compares GOP midterm election loss to a Category 5 hurricane",
-"src": "CNN",
-"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObXBjalVKVlRIUVBQYlFBekthaF9YZDhEc0JWUEs2MkhrR1ZDWXVoazdXZGlXc1JWUkxVSDcwcDVzUFZZYnBheWZhUGhBTXhqcDNZeEZhSklQYVhCRVZ6SEdCY2xwSnB4RnBsbXlmY3RzVU5YMGRzeHAyWWlHOFJEV1pGbk9VUklLQU9WaGFCT2hRY2FRUmd3Z1Fxd3RuVlhybHZkSUZsNHNDaVZt?oc=5",
-"d": "2026-12-21T00:26+00:00",
-"sum": "",
-"races": [
-"la-04"
-]
-},
-{
-"t": "REFLECTIONS ON 2026 MIDTERM ELECTIONS AND BEYOND - DETAILS ON STATE LEGISLATURE OUTCOMES & TILLAMOOK COUNTY (Part 2 of 2)",
-"src": "Tillamook County Pioneer",
-"url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZEtWa1JseEUtdWVkSTlQY2hBNmw3M3dtUmV6Nkh5end4amlreHlkTmw1aEU1NXRsZ29BX2lKUC1WQU5qMzFyX2trZ3ZCVjBwZWJwNWJDbzE1YVRINUtkOFJDdzNGd2JDOGgwQkNneUxNVU04WDJjdFd2aHNfaWEzUk1sLWtvQnJYRzJxUGl0YjhwZzAxZ2F5TFBxTkk2SDc1YnNSMkgwRGY4TG1JSTBFVHFEb0xrRDE0MTYwbVdvRnV3T2JNcmJIcjdENFFXNmwtanBHNHZTREdtazZSZmxWV1VsRUdVWmx3UWdr?oc=5",
-"d": "2026-12-20T17:54+00:00",
-"sum": "",
-"races": []
-},
-{
-"t": "Trump submits report on purported 2026 election fraud",
-"src": "Washington Times",
-"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMTBhYXpqWjFfTDBrVHc5WjNwZGRaZFhvUlpHUXh2ZHd6MVdnWklQOXFfSFNzbldfX0JzUzZuZm9MZHMwZmJzR25VUm03N3NTNlc5LWNGSXV5cmxBYUFFVjFTYU44bndhSmVMT2VDbER5eVVvUU5zTDRmcjgzeW9SY3ZmeWpJMHgwc25zYlN3aVRUbWtFZHZmcXdCSkZ2QTJhcVE?oc=5",
-"d": "2026-12-20T17:20+00:00",
 "sum": "",
 "races": []
 }
