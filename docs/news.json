@@ -1,11 +1,19 @@
 {
-"updated": "2026-12-26T20:08+00:00",
+"updated": "2026-12-26T23:41+00:00",
 "sources": [
 "Google News",
 "NPR",
 "PBS News"
 ],
 "items": [
+{
+"t": "Tracking the 2026 Early Vote: Midterm Election Results",
+"src": "NBC News",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5",
+"d": "2026-12-26T19:00+00:00",
+"sum": "",
+"races": []
+},
 {
 "t": "Analysis: Midterm elections reshape American political landscape after controversial Trump policies",
 "src": "OSV News",
@@ -27,14 +35,6 @@
 "src": "NPR",
 "url": "https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028",
 "d": "2026-12-26T12:38+00:00",
-"sum": "",
-"races": []
-},
-{
-"t": "Tracking the 2026 Early Vote: Midterm Election Results",
-"src": "NBC News",
-"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5",
-"d": "2026-12-26T11:00+00:00",
 "sum": "",
 "races": []
 },
@@ -68,7 +68,7 @@
 "t": "2026 in review: Iran, Trump and the midterm elections",
 "src": "The Hill",
 "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNWFZWlFYOU9DS2dmTUFDUkI1QmlDYUpZVWVqQk5BUUF5WWRUSTVndmx6R3hEZkJOMENJclVWS19IUVJEa01vLTFnZTBDb3VqaGptMWpoY1hnXzRGcndid09fMVFqNHlrRUZPZ3BhQ1pBSkllcVRoYUlCbDl0SEtnRVhNV2ZfQnkwTXJNNi1od2xEUnRNMkdjNjVnVEktLXdBc1Rja2RBamxuUnBKc3c3WTFnd0NzRGxpdzZnWThobmpNZFUzMzZzek5IMGdBRVlxenNXTVd5U0h5OEZsbHBaREh4YkNpTWFseHhORWdVbWJ5Zw?oc=5",
-"d": "2026-12-25T17:02+00:00",
+"d": "2026-12-25T14:01+00:00",
 "sum": "",
 "races": []
 },
@@ -113,16 +113,6 @@
 "d": "2026-12-25T10:01+00:00",
 "sum": "",
 "races": []
-},
-{
-"t": "Democrat Mary Peltola wins Alaska Senate race, defeating Republican Dan Sullivan: AP projects",
-"src": "ABC News - Breaking News, Latest News and Videos",
-"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdWZPM0hXbVNVaUQ2RTZ0cDhMNjRfQkY4bzE4VWJBQjFrWGVMTTN3V0hWdTlBT3ItcFV1NVlUWWt1TXVlRlNySllrQnZta29pTnNTNGh0NzdsWTIyd2MzQlVNclQ1TWF3WGNLMHlZbGJJa004NlhEUTkwOTFRTTEtQVlYRDAzd0NpZnRhZEdjTk9fZkt5MnVjb2RFXzg3MDZjYjZMcVRB0gGrAUFVX3lxTE52ZG9SaEt6bU95dUpRWDZXOENZZjVNeVN0cWVSYnhObEhDN3RTUUxmY2otYW8zZkZ1anhTNXRWdkh3bkNTcHpGNHpYMHhtcXlzNk9oYVR0X1VSakpxZGxZcHhwb2NIZW5PbmNlRU5SS3JWMVdjRkpxVjU5c0JrczkydnE4MmpEbkhGaGRyVzJaOE5NdmoxZXJsbnJ3VGk3S0RiWVcyekNfUktzNA?oc=5",
-"d": "2026-12-25T09:37+00:00",
-"sum": "",
-"races": [
-"sen-ak"
-]
 },
 {
 "t": "Collin County recount confirms Republican won Texas House race by 5 votes",
@@ -219,10 +209,10 @@
 "races": []
 },
 {
-"t": "Hand recount of Texas House race finds Republican won by five votes",
-"src": "The Texas Tribune",
-"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNTNmeFBLWTBnUTBiaEc3SmU1cWMzTEFYazFUbVBSVVZKSEZBX0JsWnYyUmZodlRLZzh2UXMwOGxidEV3MUp1VTdXM1IzWEdkREtDLWpXLWZqUlA4U25RbWRZM1FCbUVfTjJubmRBaDZJa1hNY1NFeXo0N2lGWUVvV1hralUzWXZtWkM3MHhaQmY0YVV4YUVDVzJDSmF4YUhMZWJUcFdIZGs?oc=5",
-"d": "2026-12-24T01:39+00:00",
+"t": "US midterm election results in graphics and charts",
+"src": "Reuters",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mYlFQMWJNR3dHZEQ1QVZ5TEo4QnRWOHYwTE9UMGh2X2x4TV8xTk1VbWNJSWZzdkdjclZFdjBNZmE5UFhhQnU4dGh0eXloOVhCeTBkekRwQUUyTzVZNV96Uml0ZXZDbHB1RHExMkphQUtLRnl3cWNMYmwyYVE?oc=5",
+"d": "2026-12-24T00:00+00:00",
 "sum": "",
 "races": []
 },
@@ -299,17 +289,17 @@
 "races": []
 },
 {
-"t": "2026 Virginia Midterm Election Results",
+"t": "2026 New York Midterm Election Results",
 "src": "AP News",
-"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zQm9vbkNhNjZDWDVDRkt1S0JGLWhFOHhxdGJyYzFncGgwckVJb0huSldQOVR0VUZwZGZjTWZhTmpmV2RNVHF1cnRKZ28ySnpUeHNXY2dmMk1DM2dPcWFkaU9CVDFjMDZqQmY1Mg?oc=5",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kNmtzQ3FneEs5Z2NHQ2RsRmpqUEwtUUxHRjdId0piWTUxQVlJNGpGQndPdENzZG5GSnc4ZmhJX1lMSHZBekttNm5lTFJWaVAteWNaRXlsX2lMekNIb3BQenBFRzAwQWZqUGRFcQ?oc=5",
 "d": "2026-12-23T08:00+00:00",
 "sum": "",
 "races": []
 },
 {
-"t": "2026 Arizona Midterm Election Results",
+"t": "2026 Virginia Midterm Election Results",
 "src": "AP News",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXZmpsZ3hhUzB4QUo1cVdmaGFCWTZTR2lhN3NRNzFFZDNaSXI2RGJxYzBwTy1SYVNFZ3VKUFZnMS1RSE9rTG01dkZFY1R4dHNHU2VLUTVCeHJYM1J4d2FBS1g3VGxySklybkZv?oc=5",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zQm9vbkNhNjZDWDVDRkt1S0JGLWhFOHhxdGJyYzFncGgwckVJb0huSldQOVR0VUZwZGZjTWZhTmpmV2RNVHF1cnRKZ28ySnpUeHNXY2dmMk1DM2dPcWFkaU9CVDFjMDZqQmY1Mg?oc=5",
 "d": "2026-12-23T08:00+00:00",
 "sum": "",
 "races": []
@@ -376,8 +366,8 @@
 },
 {
 "t": "Schimmel says he won’t contest election results in Ohio House race following Lucas Co. BOE issues",
-"src": "Cleveland 19 News",
-"url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZXBBRGhKV196Mjh0bWpXWWI4SGlZM1JpalpFQmFJQXlkZnZIWU1oSnJObEswcmEzYzNMWmRZQ3RHQlhoN1B5SE1Qb3E3Y2ZyWFNjdmlmaVc0dnVzSnBEZ0c5aTVSYWNVZXBQRmxmTklPYzM2ZVVmcWhvbTllUjhjSERpVWd4UEdrdDVXYnNrdWY2LWtUZkVEcVBGMVlBdGxDOTM1eHh3N0lFaTJkYU5HbGhwLXAtWHZVd0ZBZDNJZkd5N04xV3V6U3JsaVhUU3ZUUVhxTw?oc=5",
+"src": "WAFB",
+"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNN1dVaU42X2pORS12UXF1clNfcGxZM05CUzQzT2ZHcHNDVm9EOGYzNkhXOXBtelRSeFpOU0FlN1JTZVctMEVFYllQa3lyZUowQnlQNzdkbGQyYWZoZ3FBbGxqc1YybnhOZ3o3SkdXd1htX29UX0s3R0FVTVN3VTRmd3J5VGhWZ1NPXzM2WDJyalJMZlJvcDdVV2xJVW12MDZKTTdsTE1yaXN5LUJwZGI5VmI2UUNPalExNFJ0VjRvcWRpTEdfNVI5bXlrZw?oc=5",
 "d": "2026-12-22T17:19+00:00",
 "sum": "",
 "races": []
@@ -403,14 +393,6 @@
 "src": "CBS News",
 "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOGhzQXV1WGFxTndwMVhPeXJneGxOVm4zdGxlblhLc1Z1ajI5bjZuV2ZtcGFmd1AyZ2RWRDBmVFVjb0haaTU1cTc1Q1N3cnMweHRoZXYyLXN1WmZyVi0wREhfcGxjTVV1U2VQcmIxMnctanZGQV9DMzMzbUFuYXh5X0wtUTAzTkVJeWZ5cDMzUjBxZUd1V2xqMVNPUkxMU0F3dHhxVmVoLVpWYTAtS1pHa3Y3dEViOGlobnMtZEh5RmJUNFl1bmZaZDFEbmljblpWWVQ3R29Ybw?oc=5",
 "d": "2026-12-22T15:58+00:00",
-"sum": "",
-"races": []
-},
-{
-"t": "Guest opinion: GOP losses in the midterm elections were complicated",
-"src": "Standard-Examiner",
-"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZlZxN1JlMTIzMHkzQVhrYTlVZld2c2NGV19raVIzVDh0QUd4aU52dnQ0NVJhQXR4eFVyV0pWRUJUdDZaS0tOd2lZZVVhU3ZCRUNTa3pMWW4xTTFTZk9WWFZNRXdmTUlqV1dPYm1kMUdrTmIwNWtMR1o0LVVza0tnUTV2bDhDZS1mNXZvMXJqMzY5b3RselNQNlVMVUtPbUNCcThjWHdBbHVhYmFrbjhlNWdhQk9MdUxHZ21BaGtiaHQwby1zTWhDQg?oc=5",
-"d": "2026-12-22T15:54+00:00",
 "sum": "",
 "races": []
 },
@@ -505,6 +487,24 @@
 "d": "2026-12-21T22:44+00:00",
 "sum": "",
 "races": []
+},
+{
+"t": "Democrats delivered an ‘extraordinary shift’ in 2026 midterms",
+"src": "NBC News",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcnVxLTFhWUpXOXdmTVJYalZmY29TN3luaTRSUEhRblN6WUtwcHRqTUIyeDJuTExxa09NamxtRlR5V20ta29sU1l5WnoySzEycDFfbFR5WS1Ia25FMDF2em9BWDN6U1RiSTVHdnhoZDZKRk9aUnYxT1hFb3RhbFFVRWZZOERlUEpvSzJLamFmb2M0UW9ZRlBubWNpeUVJRDE2SlFSM2tjTzlxUmJ0bnNuc3FwdW5TeW10?oc=5",
+"d": "2026-12-21T22:12+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "Sen. Mark Warner on Intelligence Community Assessment of 2026 Midterms: \"Contrary to the president’s characterization, this assessment should reassure Americans about the integrity of our elections.\"",
+"src": "Blue Virginia",
+"url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPV2M1OElQbXllUHNJYzVha1NWcXZmN01PX01hSHFFaTN4a0tlUXVQZUROYl9rRzZOOUwzam43UU1ucVlMbzlkNHBkdmxtSkh3dDdySzJUdmRtU3VVcDNycDZsZ042R19Ud29QY2UzRDBSWFNDbGZNVkw0WUlQZE5iRHhjODBubHhXNmhJMF91aVpwNFo1aGJ2OGFMQzVEUEFiSERTemxVc3gwVlUyeUxybGZ1SXZJdXROazlEVS14bDNBelcydldKRU9TOTNTUXJlQW1RWnR3OG9DOXl4QVhaZTdETXdhUjU2WEVkMzR5MlFSY0tMVHM0ZExYbzlscW5rZjBJWVVGUTJocklWZVNZUi0zcFlLVXJ3OE9GVF9zcDJYemZvSWZQaHdYeHlqdFhWWFNTSHE1aG5LSVJ2SFRjSA?oc=5",
+"d": "2026-12-21T20:24+00:00",
+"sum": "",
+"races": [
+"sen-va"
+]
 }
 ]
 }
