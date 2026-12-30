@@ -1,11 +1,19 @@
 {
-"updated": "2026-12-29T22:14+00:00",
+"updated": "2026-12-30T06:32+00:00",
 "sources": [
 "Google News",
 "NPR",
 "PBS News"
 ],
 "items": [
+{
+"t": "Tracking the 2026 Early Vote: Midterm Election Results",
+"src": "NBC News",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5",
+"d": "2026-12-30T01:49+00:00",
+"sum": "",
+"races": []
+},
 {
 "t": "2026 Year in Review: How the US midterms may reshape Washington’s approach to Iran",
 "src": "Arab News",
@@ -19,14 +27,6 @@
 "src": "NBC News",
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qM2xEd3lHR1dpU2xwT1JLcDEyUXlVS0xaeGptQzlscXNJSHc1VVVXQnZpY2FfN0NYdlFLMGZfWW9SSDFLT3NQVEF5cDlKZUlaVGNmZW5VUlR6LXI1MGtGeHJZWU1icGs?oc=5",
 "d": "2026-12-29T20:30+00:00",
-"sum": "",
-"races": []
-},
-{
-"t": "Tracking the 2026 Early Vote: Midterm Election Results",
-"src": "NBC News",
-"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CNDhGdFFLbHU0dnFMZGZ5T2Z4LVNzYk5Mb0lHNXZhQW56U09sX1RmWmRLZmlvRnQtOHNHUlZlS3NZckF2WHF0LXVZOHROTTBCMnQzbkM2X1JCYkY5RGpwamRubEc4M3lPaFE?oc=5",
-"d": "2026-12-29T17:30+00:00",
 "sum": "",
 "races": []
 },
@@ -75,18 +75,18 @@
 "races": []
 },
 {
-"t": "FILE PHOTO: 2026 US midterm elections",
-"src": "The Daily News | Texas' Oldest Newspaper",
-"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTUFzWXRBN2lwdWVkT0FWSGlzeUhzb0JLakpCLTNtRW5IMmFMRHAwZTFpUDRYLWN2Z2pUakEwaGdDQjcxREI2djlkMFQ1RGNUOUxhM1FWQzhCbFNSdGhlV1NxYnEtRzZFT1YybFkxby13R2VrWm1qZ2tKdkVSRFR4NExSLW5SQ0sxLWJmOFRfcnN3XzFlMmJsUlp0dldlLXJOVmUzRVZDQkRRbnNROE8wZ3BodERaOWJoY3l3UTVjYS1JdGhZY0hJU1AwMA?oc=5",
-"d": "2026-12-29T12:18+00:00",
-"sum": "",
-"races": []
-},
-{
 "t": "2026 Ballot Measures Confirmed Broad Support for Limiting Corporate Money in Elections",
 "src": "State Court Report",
 "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUndHanNObmhmbi14OGJYYXVQNG5feGN0bVA1T2ZLWUlCYWhZSjRGZjNuZF9vQ2tuSXhqcXk2S0xxT0tEZlpwTDEtM0txbm9wS0swTlJSWmsxOTJNNEtrcjFiV1daTUJ1OENJZWhWZW9TRm5mNGo0NFFFb3M5aXR6T01INEVYUHJyVmU5MmpmZ1FsT1BvU2xIWFlPSWN5cDhFRkxCZXRmUlBmQ1E3bGtQYl9GMVEwajdjQkMzY2lnaVBkdw?oc=5",
 "d": "2026-12-29T12:00+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "FILE PHOTO: 2026 US midterm elections",
+"src": "The Lufkin Daily News",
+"url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUGcwSnFPekdrM2NGWml6WndGdGFnSGJqaUprS24yU1hJd2E3WDBMTHI2RS1ydEpUY25mUFFXMjdYNV8yRmZMcXdQdUF1c1dLTVd0dF9jUENENWhnY2JIaXBMYVB5Z1RvUm1XUGJFQVNzRzF3SlNjTVNBTThXQ1llU2hfT05MemlXMjBLWkp2d3FTd01QVTJmZkVyZHdNV01HVE8xQVZySmJWNVh4YlExX1pMc2JVRmZ5V2dfZ3NRUzY4M1UyandTdlQwUzFORjg?oc=5",
+"d": "2026-12-29T11:48+00:00",
 "sum": "",
 "races": []
 },
@@ -112,14 +112,6 @@
 "url": "https://www.pbs.org/newshour/show/tamara-keith-and-amy-walter-on-cuba-strikes-and-trumps-foreign-policy-focus",
 "d": "2026-12-28T23:30+00:00",
 "sum": "NPR's Tamara Keith and Amy Walter of the Cook Political Report with Amy Walter join William Brangham to discuss the latest political news, including President Trump's strikes on Cuba, Trump's focus on foreign affairs as...",
-"races": []
-},
-{
-"t": "2026 Illinois Midterm Election Results",
-"src": "AP News",
-"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LQjZMX0ZQd2E1UEdLWTZmWHBrWWVsY3NKdmQ1WjJBSzg5MXVNazVDVEl6VFdJeUV6cVVXTHpENjdRa2lRd3pvLWg5eHZSa2VtUlVDLXZUYmc3bEg0WnUyRXZNNUc5Y2l1dmhOZg?oc=5",
-"d": "2026-12-28T22:51+00:00",
-"sum": "",
 "races": []
 },
 {
@@ -160,9 +152,9 @@
 },
 {
 "t": "Data centers loomed large over the 2026 midterms. Did their presence make a difference in how voters cast their ballots?",
-"src": "Caledonian Record",
-"url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQal9GTDNTNVlWSHFJRENMSWdrejZRM1o5ZmZVS1pwZGllRkZCVnRlSjMxUlB4YUtwZzVQNXhwdmFYX1M1Q0hvWUYwRV9qMlN4T1B0RjJqM0pPOUNzWFpKRkRzeXo4dnl3UXZpbXN3ZS1veDlXLXhJSW15NDdZQlp0RExwTTlhTXFrdEUtWEh1bGxDekxTRDE0U1pBUkFSUkJ5VV9tRU54dGFUcVYxcWtJQVpNWmpXNHNTYzM2QVNiVElxbkVOY0ZJVVhLQ2IxbDliaHpfdGJzMmxKdTlnYmNFRHF0RDgyeVM5aFdzV2tBRzhnZ3NsWGt0SlRMdHlmNmlLSHd0bEgwTnAtT3J2ZlF4blJFWQ?oc=5",
-"d": "2026-12-28T17:00+00:00",
+"src": "L'Observateur",
+"url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcGMwY3hYVWZYbkh4VUcwUVlvRWNhZWl5dGU1NXVMU1Fxb1hCakh0Mzc3akpIZ21XZFhlNDZib3AwTE1yYmszMkU0Szd1LVBsenpjUWZBOXVEU2RsY2tSRXJHVVhhdDhPUHNiMjR5VUc2WTgtdjV4TzdyaWtkZVRHTjlnX3U4emtJQWlSMXNsQzhrTHFndnlUWnN2d0tNWVZ4Q0N0MTQ0cVItblFiU2RzeElXcjNoZkJ1OUZGTGZPY0tzckdLTlh0UkpEX3dEMERlVWxxWXN5VVFWN3BpMUdwM2FfSEs0X0t3clE?oc=5",
+"d": "2026-12-28T17:32+00:00",
 "sum": "",
 "races": []
 },
@@ -245,6 +237,14 @@
 ]
 },
 {
+"t": "Chastened by the US midterms, data centre industry tries to win over wary Americans",
+"src": "NST Online",
+"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbVg1N0pXN1JpTXhGcV9uQkgtaFhpdS1va2JyN2F5RHE5SWo2ekVVdFZQZ2QwVTNBRm9scW1yZmp0dFVsTnFZbGg0T3dpYkV5VXR2d011TS1KRkRONkVMc3dsa0NnOFpsN1hzU1lOMXh0Y0U4RnphaWQtdEtmcncyYjVoTnZ4enRDOFlsWXFqYlVSUEgtdnRaSkZuM3UwUFpmWldhNktKQlAwaDRkeE5UZHZwdEtMYTBHRDBZeNIBwgFBVV95cUxPQ1doeWxzQ2NaeEZTVU5IeUlZUjVlX1M5Ym05dl93bklYQkFud0ZOVW9vZ1RfTmYyeEY5ckV2cHFxanZvNU1vcmU4anNRSXE0cXM5ek1IVC1zMGJPVWtZTE10Sk9pd2JYQlNhWkgwZWI0cnZxWkNSSFF2aDJISTBIbUprdVMzODY5bUFYMFRtVzBYR0pFcXdkNzhQNDZZeWtDUFNGODRjT29RLWFRRzM4NXVNSkJsQ0RTclVZZ2pSQlZkUQ?oc=5",
+"d": "2026-12-27T09:23+00:00",
+"sum": "",
+"races": []
+},
+{
 "t": "2026 Kentucky Midterm Election Results: Latest numbers for November 3, 2026",
 "src": "LEX 18 News",
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lVjZwUXpVMjVGS19OSlNFeW1yaDRScUlSWjJLdW5ydFZocGlhcGdBNC1uNmtYQW1xOVYwNHFubXltM1hYbEZmN2pYZFEwZ1U?oc=5",
@@ -265,6 +265,14 @@
 "src": "Cowboy State Daily",
 "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdDYwN1hsLURjREFfSUZZNmxsNmhtdm1Ic2djT1RDT3h1UkhTeEtVeXpKNjl3OTBsWkYwd3o3Unh6TUg4b3gzSjlXNV9iQ3YyUGg5aEhWZklVeFU2VnVwRHdtdExGREo1alIwMmVnNnhYODFSWlJQWldiZzQ1bFBydXRNVVhZYU1adFZNSGZoSmE1YmpjSjBzTmhKbUJVME5GcTFtb2RNQndhaEpXb1haMUF6T0o5YUE?oc=5",
 "d": "2026-12-27T04:05+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "US midterm election results in graphics and charts",
+"src": "Reuters",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mYlFQMWJNR3dHZEQ1QVZ5TEo4QnRWOHYwTE9UMGh2X2x4TV8xTk1VbWNJSWZzdkdjclZFdjBNZmE5UFhhQnU4dGh0eXloOVhCeTBkekRwQUUyTzVZNV96Uml0ZXZDbHB1RHExMkphQUtLRnl3cWNMYmwyYVE?oc=5",
+"d": "2026-12-27T00:00+00:00",
 "sum": "",
 "races": []
 },
@@ -367,14 +375,6 @@
 "src": "the indiana citizen",
 "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FazBvMGlUUW04T2xWcG5NdDYxeW9ZYWpucWtFOHFLVlJseG90ZnFCWXU5OUMxRjlhTHdGcml6Zjl5X1BINDQxTC1fQmhZU2Zyc3JGUVBBbUFiZXc3dXdSbXVSRE43MC1TR0Zyag?oc=5",
 "d": "2026-12-24T22:40+00:00",
-"sum": "",
-"races": []
-},
-{
-"t": "Texas House race decided by 5 votes, but Democrat disputes recount results",
-"src": "KXAN Austin",
-"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV3pVbDdmalJiR3VnZFNLU0RUcGJHQzhLREdLbVJuOW5CRGhWcUpXYVFGQVJjbGYwWGtvclI5Si1udW5WcVNxWlVlOEY2V25aQVRYbWtOM1U5QzRWNkFQQ2VZbEZiUnVQMDF1dFNqWUhnR0l6WjF4ZW5NZmFsR3lXSWxJc04ySUZGdFhHMEZJekM2Uzg5RkNseHctZ2lhQmRiYlUxQlE5eW4wWi1BYmtMLWVfTHlYQdIBuwFBVV95cUxOMC1VT2tHblVuRTlydU84dTExOXJnVnIyZHNPSEVKeXY2QnYxT0V3QmxaZm1OU2JYR3Voc29neFgtWW1QSFFnUmE5SWtraUt6cE9oMGJOeF9IWTBXU2p3SVFzOURLSzJ2eEtSM0pGc2NhY3ExV2R3U2k4TGtYSUpKcGpnWUltS2pfcEk3aXhxcl8zUE4tWnZlTVc5b1h2YlJfd0tOMXRfVDhicXpVRlE2dndyWkF1MUNlMU9r?oc=5",
-"d": "2026-12-24T21:49+00:00",
 "sum": "",
 "races": []
 },
