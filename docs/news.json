@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T22:16+00:00",
+"updated": "2027-01-02T06:21+00:00",
 "sources": [
 "Google News",
 "NPR",
@@ -7,10 +7,28 @@
 ],
 "items": [
 {
-"t": "Midterm elections, flood recovery, immigration reform and battle for the Bears | Crossroads Politics looks back at 2026",
-"src": "WTHR",
-"url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPa1F6RDJaZzQyeER5d18zYjBhelN3T2NvSmxyRWhQejVxQWlhY1JJWXc0UzdRZFpHNlVKQjJrQlpxY3d0NWRUNjc1WWkxOW05NWdpa0JRb2M1M2REdmk3YjNRYU5UbllFb3lId0VUV2dlQzN2eEtfdzZYYTRRYVNFbmVvM1RJSlZxajQ0VU5YX0FUSnd3MC1Qem5BbkdqRGhjZldBYVY1OEtvTWc4Ui1tc1dDV09TaHhQU1dRSDRjV1lOMFNiYkEwdUthNXdFMWZ1TEp0akZJWUZrZ05Sakk3VXlIMXVtMHFlazBNcEtNdmYtZ05BQ0hUYUxFaUxFd2JibXFfeC1zbVo4dlY4bXRnV2FYZVhuRE8tUE9ORGlGSjNrYlhLUzlBS2RQWE5qMUxIYXhLeGkzb1dLUHB5Z2c?oc=5",
-"d": "2027-01-01T20:43+00:00",
+"t": "Texas governor’s race 2026: Abbott and Hinojosa on the issues",
+"src": "WFMZ.com",
+"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWnF3M1NGNThDSU1HbzVRR1Q2WHBSeE1FQ0VialJIOF9KTkFYeHJNdzhnLXRhdk82dmhtX1pWZ194WVQxeGY4cEdJSDFHTkpBOG91cTJMaHk5ZmRtLUlNYjB2MGFzazFOY2VpOFFUcm5lS0hYQnE3aG45Q25xY2RFVHNROHlMcU1CTXJMWTlIOExLQ3VwWTczVXU5WG9DdHdrZ0VZbzdDRHIxalJYS0prN09rOFpuSmM0a29yMlB1QTRzTWJPLXYydl85MG05SGlNT3JtZUJRaXM3Q1Vt?oc=5",
+"d": "2027-01-02T02:23+00:00",
+"sum": "",
+"races": [
+"gov-tx"
+]
+},
+{
+"t": "The 10 best political ads of the 2026 midterms",
+"src": "voz.us",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMlQ5eHFJY24tU2NhRXdiWWtiNlZ4REphNlJkcVNRYzRyUnVmRVNhZURYekhGay03NkxmYjN5eUl0MG5vMU0xMFdBTkoxWGpCejFFU3lMdmVzQ3hCSU1uNDVYcFNhY2JmX2tiX1NlMjR0LVRKQ1lSNjd1QkZVVHVxNE5UZkNjS045bGZzNE81cDJFdmUwaEhwc1RvYw?oc=5",
+"d": "2027-01-02T01:10+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "Women make history in governor, congressional races in 2026 midterms",
+"src": "ABC7 Los Angeles",
+"url": "https://news.google.com/rss/articles/CBMi5whBVV95cUxNU0c5SUVQVmd4enBvNWZvYW9XVlIzZGVuNHlDUFE4VGx1YzBjT05YbUFDc1d3QjJyR21xc0dpa2R2bndqX0dKQmxKZ2dlLXFGRnQ3QzVFUWFGWWhtM2x4enRMZlZwN3FwM2FpMGxtVEJGTzg0aHFsYWt5cFp1QzVYYVN4QlRIY0tUNlh5OHlYQjNEWnMyWXU5RFIxYW1pcnZ6NEpwdlIzMm5MRldQZWcxdDd1UGNNcUxMYlYxLUo0a1o3T21Hc19kY09uejhUc0cwMWpZakRUXzVCSGR2bDhmUXQzSFNHUG9vdFBDTXRwTGMxQlp3NGtkTFhCU29VdWlOWE9nVGZTdU85WHFqcG4wQ0pmZTdnMFZCejc2UHRUUW5UaWhPaHZOcG5iTWdNTHl0aFBjM3cyejZOeWo2RlRYZFM0LV9lUDBZSlBQZ2o4YXVLOXBNLVpTWmNmNWJYcnV4c0JILUxFOFlDVlptb1JFQzlRcnlDanRUd0dBREVtU0tSNmFrY2ROYzVlYy1yeXZLYmRMZEprZDRPZ3VpMGd6STgyLUlYUERuNy1ZZWRoOEM2bS1UQnVHS2ZjQXo3TE50SWJ3MDV5V04wSm1NdUpJb0VKWVZnVmNOZ3d5cG9POGVmY21lZHFGVk5yRlBJdEJzNzd0WldtSnNOUVk5OXY5SXVkYU5aa29vNWpYd1dPLTdscGlVM2RwQkFTdTBESVpscDRnX3hpaFJrODI3SGs2VkJ5QXVDVC16M3V4Rkpld2F4TXVRRVhrc3dKV1lGOWNLWERDTVZ6VVZlZTVQaEM2Nkd4VS1VM1MtaThJVmh0Zk8yNUUwSlVhNHRxZUVxVzBJWFptQnF0OEViSVdBU1RIMVRsWVdLQ2Roc1F2cVlWNkVOZVhXck82Rk1abFMxdVhfbkJ2Y2J3WDJDYzM0VW5BdXdicGRMc0J0ejhuNGNPbFNiN3BiMlpaVkRYdms5cUFYRk1JRVAwM2JlSk5BaWJMbzNGeFJjOEpQcDhmNnV6VEtXank2dno3bGE2RjYwUXpOVzhyeHhYTG1ETFZ3Wks3T0ZuVVVTWlVnb3JzSEhkQjRuZDJobkYtMjJ0Y3JnbkFnX0ZnZUlPeXQ3X2NaRUF4d0Z5bldFLVY2a2NrZmNyUU9kV2JQVFliSE0wM3NzRGR4a2J1TVlZRFM0enNOX0d2Si1jSVVYYmJ0TTVhRzJleEVabjJfUnlZRnJxdVhQYnpYTGs2MGlLVi04Z3ZqcUF5aG5oUUtvRWdWd3NGS1Y2X19XY2lqTWFzSjVYekRCN0hMd1lKTjVYX1dwQlphRmsyN0FBajhTS1F6U20tdnU5MzJOZUY5TThuTFNXQ1RmWUx1UEtFVzduSmI2OHJDT0N1VldibEYya1ZZSEN0djRWdmlZS2E4UWkxd2ZRLVZXcTZWWDcybm15ZGxFYUttbWRGNTdqY1RqZVpjb3hYaVBjdjdhYU1kTFQtS3F1NWFGSHV6eWJwZWJsTQ?oc=5",
+"d": "2027-01-02T00:31+00:00",
 "sum": "",
 "races": []
 },
@@ -103,48 +121,12 @@
 "races": []
 },
 {
-"t": "Women make history in governor, congressional races in 2026 midterms",
-"src": "ABC7 Los Angeles",
-"url": "https://news.google.com/rss/articles/CBMi9AhBVV95cUxNNHNSX3lQdjdKUWY5YThRQmNsX2J4MUJJREJWdXlKcEdUUWdLYTE2cEcyMjNId2hnRmpNS1hLRl8tQkJZaXkzTzc2TE5SWTZ0TTRjZlM5TDhLbjZHV1ktZWJwZGpIejN6bzkzMGtfRzVVRUJnc3l4S1F5enhudTJLRTFHa2wyM2o3anlqMkJsU0NSalo3QnlCZXpCVmpWdExXaHlUNzdYZDQ3TFhjaUFyc3U4X2JUcDRCaVBPUkt4MkRJa09HcGdiQVJVV3ZDVTdvcm55YjNTTmNHZ0FGN3NBMUVYbFFoelpvZ0Q4eXI4WFlJSGVGNE5LdVptaHY1RjNnUm8tNTdsS2luNFMxdWNVcDBkUEluWnhiRnB6RzBldC1MM0VCLUZjWWdlSFcyNVYwVEtVNlljWTNzcEFmVzA4YmFDYVFScE1GZGVtZEJuUndweTA2ZUVCWTY2Q1NMVlRFNVdWaXk3d2dUazVtSjRPU2FaTDlRaGdneVp1RWZRemY3V1VuaS1IaU1LenloU2l5N3ROMlphUGhWc0phTXV0V21jQVlDN1MzMUNBSmhEVkJWcU5idXlGTHQteTY4REp4b1AyTHNpeFc1YWcwT1NjZVRzcXVGam5acGtTOUU2TnV2aTM1OWZzRWV5dFF6UFFPY2oyUlN6ZGltWnhBSTdkQUU2RXpIajBRUEtlTGppcGRiSTJSdWhTVzZCUlZUWS1aSnBDYnRwbHdXRlpITURHdy1qZ294bWlLSWdpazBqRFA1QVRucDdpeEhVNGQ3VnBROVJlb3J2bDUwR2FCLUJPQkJGMzhUb1Z6VnRoU3JVNWg4cUQ2elhHVlF5dEl1R3RYOFZfYlVDSFZ2X1k1WHFDcWw3T2phNUFmMTZ5TkdkSVJYT3NEcWtMdHRTTzVzTG1mZWlvUFZTUm1pYkxUYTJ3ekM0ZzhFc2dCNzBPT01FM1BZdFlSNmFzZkh0QkI1U2pkakNSNWZLaUR0U0h2NFNUV2pQcDJLVHgyUjVzNk5wSFY3R1NhUWZhZDVTZlR3bzMtY3pvNHFNWHlJaFkybzZtZ2gwZDM1T3g5ZFh4Nko5S3NvOV96T3FxVkljbGV4cFdUWG1ORUJaU0tKbDJFN1B1VVVpSDZZemtxR0h2VU5qN3o5OGUySWhpYnRJUlFSbXlHRjdSN08xM0FEQnE0Ulk2UHZDTXVXVzJsYlBNWUxZNTVnb216cU5BbDJYM29VZUdBZDhCMnYwLUprSVF1T19xdFF6OG5ZYmRQdmU0bW5ZSEpMRUJQRzVnMWMyRVhBcHZSNGJRWFVyWklXTUdsZ1JTa3FYNGFSWXJiaktQVlZTb19kQTFYY0JWQWN4NmgwMFF2aWk2QmpnSjVfZ24zZnZxbThwNFBWeDVhd0xWMmM2dlFtM2xMRHRGZF9jbWFVSHM3OWNkYWlmelZfOVlTOXVPMG1ITl9CSXgxeEZ2dGhFbUxvcHppZnRGVnNNclRRRXZ3d3RFaDRoaGx4aFNrRGV5ZlNaNGk?oc=5",
-"d": "2026-12-31T13:27+00:00",
-"sum": "",
-"races": []
-},
-{
-"t": "2026 Review: Democrat James Talarico’s U.S. Senate Win",
-"src": "The Texan",
-"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNY1A5Y002dkpEY2lYb1U5bmtmbFV1cENHMjE4dGVnTDVzSE1JTEdIVGZVRzhXcmlxbkdGZHJ5eFR0RnAzOU9GejhCWk5ZeXREd0laeXItQVYtcjdoMTBCV19MMWx1cTU3aWZpTDhudUkyNVBrU3N0SXAtbUY0NXB1TUpHNFVDZEg5QkZVejRUam91WE5oYThoZ3M2YkVyZlVpb3k4NmNqbnJZS2N3VWREX1dMNXFaVUhjX3ExU3RIVDBiU1JtN2pYaEZQWWc2RXdEMEJDYTVB?oc=5",
-"d": "2026-12-31T11:08+00:00",
-"sum": "",
-"races": [
-"sen-tx"
-]
-},
-{
-"t": "The 2026 midterms in photographs",
-"src": "Armchair Lehigh Valley",
-"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91cldXS0hPSnR4VGd0dmxXZHFfTjJ5OHdscGViTkN4Xzl3XzZRWXlFeXRzYVh0emFfXzVOSXp3amxPQXZiOF9HOHNoRXptNmJJcDlpWXo3VnNhaFo0cHA3bERTTzlmZw?oc=5",
-"d": "2026-12-31T11:02+00:00",
-"sum": "",
-"races": []
-},
-{
 "t": "Ten events that defined 2026: War in Iran, French student protests and the US midterms 'blunami'",
 "src": "France 24",
 "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSXVlTlc2T0tjQzR2cDJpVGdxSkNfMHQwX183N0xvT05Xa2ZkZHZVMlY4SUFBeGl3dEdtTTVLTnRlZXZCUUNrSlkxZDhaMEt2WWJDcnNNQXVaSUhXM2YzMk05cnFVVUliU1cxREYzTjF3a1dTR3dZVWtaVExjVUdSWU9YSVZ2WXZ5eVRoTExENGVYT19XZlJkbmE2WEZ6eWxuWmdGSHZ2eGN1eUh6Yzd6b1hwdVNLdC1aeXZYNTR0SW1tX0NpRTlHY0xVU0NPVGlCSTQxaQ?oc=5",
 "d": "2026-12-31T09:39+00:00",
 "sum": "",
 "races": []
-},
-{
-"t": "Mary Peltola | Alaska Native, Yupik Tribe, House of Representatives, Senate Candidate, Facts, & Biography",
-"src": "Britannica",
-"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92N0FJZENqSDhaTVhWZzVOQU5STXRMTjJxWkQ1RE9PaHg3U2dBcnJSeUIzNjhPMlYtX3NRbDViUFlQUnhSVzhhS05pWGV3RGUyemJVY3NQZl81NzQ1Qnc?oc=5",
-"d": "2026-12-31T08:00+00:00",
-"sum": "",
-"races": [
-"sen-ak"
-]
 },
 {
 "t": "Illinois Governor Election Live Results 2026",
@@ -167,44 +149,18 @@
 ]
 },
 {
-"t": "Trump rallies in deep-red Alabama to 'thank' loyal voters as GOP eyes a key House seat",
-"src": "ABC News - Breaking News, Latest News and Videos",
-"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS1lIRTczX1JDWjVydG9PSWpNdFZZdG5USklYZ2lsaU96QUg2U2RqNzE2OS1zc1B6QVJRWTdob0tqSDloSFZBSGNBQWFfYUVwTDVHXzBIeW93ci1hMi1kbDdwUWsxOHdnaHZlQXhYRUp1bWdJX0I5N3BwbEdrSUdlWU1qTlVfV01ULTVYbWx5Q2lEam82LWNBbdIBngFBVV95cUxQSnBPRUdJV2xPSnA3elVLWG12YmZmcXVzVjlHRTNJYmxWMkdkaHVETzljdUFPUW9jRmdDUkhjVEgwbHROOUtqVEVEY2NvQldaMFBQOVptNXNtRXdCNHpIVFotOExuMU1Ha0d1VWdsLVRteldtMDM5NVBlaEQ0M0hSTzR1RTM3RmFfVFktWExKNHB0Zl9Ta0NvTlZibHBrQQ?oc=5",
-"d": "2026-12-31T05:55+00:00",
+"t": "LIVE RESULTS: Track 2026 election results from across Arizona",
+"src": "ABC15 Arizona",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyeElKejRxUXVhdjBGYkJ3LXVja19FMzdCTmNUdkx2ZmdrbGZuOFZCU2NnNUc5RjczYm5tQUNmUHlMb3pyemFXLUJjY1JORFE?oc=5",
+"d": "2026-12-31T04:28+00:00",
 "sum": "",
 "races": []
-},
-{
-"t": "Iowa primary results: Trump-backed Feenstra concedes to Lahn in governor primary; Hinson and Turek will compete for open Senate seat",
-"src": "ABC News - Breaking News, Latest News and Videos",
-"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVVBaNWN1X3lJY292SEY4elgwT1cwd1BSUzdHaUstWFpsNWZwSFh1d2JpZ0czbUl5SUtYNFBNS0pReU9jQ0hNMk1MR2ZXYXJjV1FYME1Td2RSTjRSS2h6ZEliZXVRcHNUT1MxQUNsZEJtcjRPTEdpYmNOanNyMlJ4V1A1Sm0wam5ZVzJjOTJwdELSAZYBQVVfeXFMUDlUU3ItYjBnci1nZF9TaVpoVTk3YjNEQldBS0VGR2l2TXB0STRlQzVrOVZSNjg4OXZ3aUI0YXdFc3BPeldDMGRzOXZlSWl4REhuaE1pY1NIU19qT010Z2NEdk1MajdKaUpxeU5wT0drRVppWm5MR2hoNXhVWjdwbXFsdzByQ0FhdUtxWVFmajdiSjZiNEtn?oc=5",
-"d": "2026-12-31T02:58+00:00",
-"sum": "",
-"races": []
-},
-{
-"t": "Trump-endorsed Rep. Mike Collins wins Georgia GOP runoff to take on Democratic Sen. Jon Ossoff: AP projects",
-"src": "ABC News - Breaking News, Latest News and Videos",
-"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWW9TNGl2ei1tS1JmazJ5eEFhV0RhQjlNb2RaNnZXYl9zMGQzbndoZWdwOXRHNGFnM2t2LUJueC1keXhTYy1xazVQLVI2SllWUDVNYTdtdUVOWVBJalVPaDBLNW9EcHlveVlvbDZ2ZE5oa19yQ3B2N1pHWjFuUTFvWmlFRndqRW0yZ3Q0dWVNemlfSVEtN3JYcU9fdktoWV9FZDFSNmowT29HZmNlTlHSAbMBQVVfeXFMTWdtN1R6ZW1qemxnck1famJyT0F4eXQtRW1xVUtTakt6ckNzRVhabkRxWHlrU0ZoS05oVEQyT3BEck1Ic1ZqNTd3bmUyemVkY3ktZHlka1lBYkNBdEY0OFBCYTlxZjV6dXJteHc0YXhQejhNYzhLTGtlZU5ZcnZUM2dmRnRsNFNKbVczbHBCcl81NUJUY1hLNkpHNTV6R0RkdHM5dWZ2ZjBtWGN2cTFTLXV0Ujg?oc=5",
-"d": "2026-12-31T01:32+00:00",
-"sum": "",
-"races": [
-"sen-ga"
-]
 },
 {
 "t": "Democrats’ Midterm Revival Is Top 2026 US Religion Story",
 "src": "Religion Unplugged",
 "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUVpodFVMN0p1bXZlYmxyaHpjSTJFQzBIMkFHWlUzSkNueW9la3h5VC15UVZKN1lHaW01aGdNb2NpY0hfSUtScWhDcV94dkZrV2lOalpBWTlZY1ViYy1uRlExX2NPM3RUX3paT3NLaW9xbENMTUdKMnFoN2t2R1FvQmhiT0FJeU56cVlYVXJrSWRXNXZESzhqVGNwbnE0VGU5dTQ4?oc=5",
 "d": "2026-12-31T01:28+00:00",
-"sum": "",
-"races": []
-},
-{
-"t": "Black candidates from both parties made history in midterm elections",
-"src": "ABC News - Breaking News, Latest News and Videos",
-"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTWs0WVp1QjJ0QzhUT1dhbzRxcWp4WDFBN2RmUkVoUzVRU0o0ZFdCVm01UVotOE9LcnBONUpTb2ktRlBCRGZSTGFqSk93NzhudmZnZjV4RzladDN1YkFsYlRWU0FXeFJkdTNBQUhrbUI5S3JEME5qUk5PWDFzdnBrU1ZvbUtVSlRDdGZvWWFseGJxQ0ppMU91UW1JX1JlQ1Q00gGmAUFVX3lxTFBqNzAyeXo0SGQwalRKVUNSQ2JFdkFDZmdYQVdkQnlUam9ZOFdsdmRQT1NDaURDUWVXMWhaRWdnZzhVYXRfOWo0M0c0MzQxWl9oNmJMTmJhZjBRcEdxNDEzbk1YVFV6MHFhSzlPMEJ2dUMwU2pwd0FQdDBlZG1DU2hvRG1hVWdvRDlsci1kN1hocFJsdHlraVVvZEVQRk92Z216eXNiSVE?oc=5",
-"d": "2026-12-31T00:57+00:00",
 "sum": "",
 "races": []
 },
@@ -267,6 +223,14 @@
 ]
 },
 {
+"t": "2026 Virginia Midterm Election Results: Latest numbers for November 3, 2026",
+"src": "WTKR",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJdGx6Xy1nRUlfVEpOWGgwaTVORGNBWXQtclRhLW02WGI5cU5xSGxOaEE5NDAwU1E2UXVpVnhlemtWRDE2eTRIYVc5OUJHQQ?oc=5",
+"d": "2026-12-30T08:00+00:00",
+"sum": "",
+"races": []
+},
+{
 "t": "US midterm election results in graphics and charts",
 "src": "Reuters",
 "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mYlFQMWJNR3dHZEQ1QVZ5TEo4QnRWOHYwTE9UMGh2X2x4TV8xTk1VbWNJSWZzdkdjclZFdjBNZmE5UFhhQnU4dGh0eXloOVhCeTBkekRwQUUyTzVZNV96Uml0ZXZDbHB1RHExMkphQUtLRnl3cWNMYmwyYVE?oc=5",
@@ -301,6 +265,16 @@
 "d": "2026-12-29T16:20+00:00",
 "sum": "",
 "races": []
+},
+{
+"t": "Scholars reflect on Mississippi Senate race — ‘Bigger than Barack Obama’s election’",
+"src": "cedarnews.net",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWDFNSDJCS2o4c0VqQUZQeHA2NkxQenEtZHVaamJOU0hHWHdzVF9QeUJuVmZqeHNDYmVsTnlGaWNHM1dKbkRrUVR6T2cwc1R4LV81dkpHYXFCME9hQkppaGdodTg1U1RGVlViVW1CVHhObUJqRl9ObDJXWVJmOEFuXzhOWVdoeEtLcGhmbUN0TEFKbkh2cTMtbg?oc=5",
+"d": "2026-12-29T16:01+00:00",
+"sum": "",
+"races": [
+"sen-ms"
+]
 },
 {
 "t": "What’s next for GOP after 2026 Midterms",
@@ -377,19 +351,19 @@
 ]
 },
 {
+"t": "U.S. Midterm Elections 2026 – Live Results & Trump News Today",
+"src": "CTV News",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBod0VRa1dmNlQ0czl5V3RwU2huZnpzSTZjUl9ZT0ZsNjltUURVOUxuVHpEbGltRzVxQ0JuOWJpZ09XQWJvNGk2cGZ3V0dMM05fR1pkZ3Fn?oc=5",
+"d": "2026-12-29T08:00+00:00",
+"sum": "",
+"races": []
+},
+{
 "t": "2026 midterm results reshape Congress",
 "src": "nbc39.com",
 "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYXR4Ry1pQ3NoZ0llcXdZc2FLbW8tXzRDZkNwNThXcnA5a0IyV19LeUJfYjhEVHd2Y0dQYnpzNlBMMmEtOUVNdEhzRkFQSThOdy15X2J1X2xqZzg5YXVDeFEzdVZ5QkJLenBScllvOXZqMHRDcVZxTEg3Y3kxMjUxTWx4alJmUnB1Si1tUTItZkJod3gyb2ljX2tkRHYyb05ObEtqYVFUeEVvOGkwUEtRNHNUVzkycTdhakE?oc=5",
 "d": "2026-12-29T00:17+00:00",
 "sum": "",
-"races": []
-},
-{
-"t": "Tamara Keith and Amy Walter on Cuba strikes and Trump's foreign policy focus",
-"src": "PBS News",
-"url": "https://www.pbs.org/newshour/show/tamara-keith-and-amy-walter-on-cuba-strikes-and-trumps-foreign-policy-focus",
-"d": "2026-12-28T23:30+00:00",
-"sum": "NPR's Tamara Keith and Amy Walter of the Cook Political Report with Amy Walter join William Brangham to discuss the latest political news, including President Trump's strikes on Cuba, Trump's focus on foreign affairs as...",
 "races": []
 },
 {
@@ -433,6 +407,16 @@
 "d": "2026-12-28T12:00+00:00",
 "sum": "",
 "races": []
+},
+{
+"t": "A comprehensive map of how Texans voted in the 2026 Texas gubernatorial election",
+"src": "KXAN Austin",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR0c5cEd4TVdBbEpDRXQ2ZUFBUmlmR2l6UlZaeWJSeVFIZHVWc3NEcmJpZVEzR2oybXZiZ1F2QmR4LUt0TXAxWUM2dkxYUDdVQU9WQ1N2REZtU1BYYjZoTHFSU2JGcGFnMlg3LWlwZ2wtbTl1NnI0RmNqZG8yUDdCclB6cHhFY0RTQ3lsQ04ydWpBZjhKekJfRFp6VEY5VkE?oc=5",
+"d": "2026-12-28T12:00+00:00",
+"sum": "",
+"races": [
+"gov-tx"
+]
 },
 {
 "t": "Hand recount of Texas House race finds Collin County Republican won by 5 votes",
@@ -505,6 +489,22 @@
 "src": "OSV News",
 "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMFM0Z1YyZ2dBakhiLVBGZTJ0TjZsVVMtVENVY0JfNXRuZlJoUGM0eTZWMVpyd054YXpGd2cxMy1iLVlNblNfUmt1LUZkcE5QTzB2eWlYem9VVzBQa09ucEV5b1hObVJtc2NHQWwxOFlRUVBIWjVSLWQxTmUwRFRtYVEzRUZhOGtkUVlTYklkS1lHTFNqNWgzRlFPaHdYSmhmMTNBZmM4Ym0xeVlEczdFRzJ2cDZmV0lJdzg3Tm9SMFc?oc=5",
 "d": "2026-12-26T18:13+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "Trump attacks 2026 midterm results, Democrat-led cities, immigration in political Christmas message",
+"src": "MS NOW",
+"url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNTVfNTl3ZGRDcjJ6NWJWSVZMbWFPUFhTazJsWC02QzZZNDJFQXMtdm12WDduTzBFR2JWR2E0anh3MDRSWGswVmFMVl9RMDZpQnV0WEJhY0hkVlMzMnBlYVFFSHdyRGVMa3lBajZHeUxxWDlFa0Y5UUprZ2hpbHpOOVBiQktaempPNWRWSGJKUGxKSjhwUm9veGVfenRvRnhTOHU2Q1ZCZTBCZWV2ampGRWo4YVRsQXowRGFaYWtjbGkxTHFfdlJQNmVVRG1Nb0c4QUp2T1pqLXNFc1g4eUlkVUh3?oc=5",
+"d": "2026-12-26T13:01+00:00",
+"sum": "",
+"races": []
+},
+{
+"t": "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028",
+"src": "NPR",
+"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNT3ZvNUpwdmF6QUY3RXhvekhpUFhBZld1b2phWVVmTlpZdlAyWGRXYVFHVjNXZVdreFZpYnJCX2RSendPUGJxXzdvSXhsdmVBck1ScEVYQkpJcWJMcTBFLVRCbXREcWFqMkNzVk9FVFhvU2xDM1RnVnQ2TkRpRl9DZXU1Tzl6RnAwdG5UQjVkT0ZhVHA5bHVweDFneW1oaGk2YW5KRk1XMWthSWRMd09LSkJ5VUk1VFVtNGc?oc=5",
+"d": "2026-12-26T12:38+00:00",
 "sum": "",
 "races": []
 }
